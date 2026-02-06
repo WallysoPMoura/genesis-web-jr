@@ -1,0 +1,191 @@
+/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&family=Nunito&family=Open+Sans&family=Poppins&display=swap');
+@import 'styles/grid-utils.scss';
+
+//Validate
+label:has(+ input[required])::after,
+label:has(+ div input[required])::after,
+label:has(+ select[required])::after,
+label:has(+ textarea[required])::after {
+  content: " *";
+  color: #DC3747;
+}
+
+.required label::after {
+  content: " *";
+  color: #DC3747;
+}
+
+.required-asterisk {
+  content: " *";
+  color: #DC3747;
+}
+
+.invalid {
+  border: 1px solid red;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+}
+
+body {
+  // background: #C8C9BD !important;
+  background: #FFFCF2 !important;
+  overflow: hidden;
+}
+
+@media (max-width: 1024px) {
+  html {
+    font-size: 50%;
+  }
+}
+
+@media (max-width: 768px) {
+  html {
+    font-size: 45%;
+  }
+}
+
+@media (min-width: 1440px) {
+  html {
+    font-size: 70%;
+
+  }
+}
+
+@media (min-width: 1920px) {
+  html {
+    font-size: 80%;
+
+  }
+}
+
+.breaker {
+  width: 100%;
+}
+
+.modal {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+
+  text-align: start !important;
+}
+
+@function calcSize($size) {
+  $col-size: 8.33333333%;
+  @return calc($col-size * $size);
+}
+
+.sz-1 {
+  flex: 0 0 auto;
+  max-width: calcSize(1) !important;
+}
+
+.sz-2 {
+  flex: 0 0 auto;
+  max-width: calcSize(2) !important;
+}
+
+.sz-3 {
+  flex: 0 0 auto;
+  max-width: calcSize(3) !important;
+}
+
+.sz-4 {
+  flex: 0 0 auto;
+  max-width: calcSize(4) !important;
+}
+
+.sz-5 {
+  flex: 0 0 auto;
+  max-width: calcSize(5) !important;
+}
+
+.sz-6 {
+  flex: 0 0 auto;
+  max-width: calcSize(6) !important;
+}
+
+.sz-7 {
+  flex: 0 0 auto;
+  max-width: calcSize(7) !important;
+}
+
+.sz-8 {
+  flex: 0 0 auto;
+  max-width: calcSize(8) !important;
+}
+
+.sz-9 {
+  flex: 0 0 auto;
+  max-width: calcSize(9) !important;
+}
+
+.sz-10 {
+  flex: 0 0 auto;
+  max-width: calcSize(10) !important;
+}
+
+.sz-11 {
+  flex: 0 0 auto;
+  max-width: calcSize(11) !important;
+}
+
+.sz-12 {
+  flex: 0 0 auto;
+  max-width: calcSize(12) !important;
+}
+
+.end {
+  display: flex;
+  justify-content: flex-end;
+
+  width: 100%;
+}
+
+label {
+  font-family: 'Montserrat', sans-serif;
+
+  display: block;
+  font-weight: bold;
+
+  color: #333333;
+
+  margin-bottom: .4rem;
+}
+
+.hot-toast-bar-base {
+  font-size: 1.6rem;
+}
+
+@media (max-width: 426px) {
+
+  .sz-1,
+  .sz-2,
+  .sz-3,
+  .sz-4,
+  .sz-5,
+  .sz-6,
+  .sz-7,
+  .sz-8,
+  .sz-9,
+  .sz-10,
+  .sz-11,
+  .sz-12 {
+    flex: 0 0 auto;
+    max-width: 100% !important;
+  }
+
+
+}

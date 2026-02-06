@@ -1,0 +1,22 @@
+<section>
+
+    <div class="search">
+        <h1>Busca</h1>
+        <form>
+            <label for="search">Pesquise a ferramenta</label>
+
+            <div class="input-icon">
+                <i class="eva eva-search-outline"></i>
+            </div>
+
+            <input [class.searching]="options && options.length" id="search" type="text" placeholder="..." name="search" autocomplete="off" (keyup)="searchSubject.next($event.target)">
+
+            <aside [@listAnimation]="options">
+                <ol>
+                    <li *ngFor="let option of options">{{ option | titlecase }}</li>
+                </ol>
+            </aside>
+        </form>
+    </div>
+
+</section>

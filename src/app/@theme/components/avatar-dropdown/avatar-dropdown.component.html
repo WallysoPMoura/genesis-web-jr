@@ -1,0 +1,20 @@
+<section>
+
+    <div (click)="opened = !opened">
+        <aside>
+            <i class="fa-solid fa-border-all"></i>
+        </aside>
+
+        <span class="name" *ngIf="displayName">{{ displayName }}</span>
+    </div>
+
+    <aside *ngIf="opened" @slideUpDown>
+        <ng-container *ngFor="let option of options">
+            <span *ngIf="option.title != 'ge-current-date'; else currentTime" (click)="clickOption(option)">{{
+                option.title }}</span>
+            <ng-template #currentTime>
+                <span (click)="clickOption(option)"> {{ date }} </span>
+            </ng-template>
+        </ng-container>
+    </aside>
+</section>

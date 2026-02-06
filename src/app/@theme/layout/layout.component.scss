@@ -1,0 +1,331 @@
+$background-primary-color: var(--background-primary-color);
+$nav-width: 25rem;
+$header-heigth: 75px;
+a{
+  text-decoration: none;
+  color: #fff;
+}
+header {
+    z-index: -1;
+    height: $header-heigth;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 2.5rem;
+
+    background-color: $background-primary-color;
+
+    font-family: 'Montserrat', sans-serif;
+
+    box-shadow: 0px 10px 10px rgba(0, 0, 0, 0.1);
+
+    aside {
+        &:nth-child(2) {
+            button {
+                display: none;
+            }
+        }
+    }
+
+    .title {
+        display: flex;
+        align-items: center;
+
+        cursor: pointer;
+
+        i {
+            display: none;
+        }
+
+        button {
+            justify-content: center;
+
+            width: 3.5rem;
+            height: 3.5rem;
+
+            background-color: #fff;
+            border-radius: 1rem;
+
+            font-size: 1.6rem;
+            font-weight: bold;
+
+            border: none;
+            outline: none;
+        }
+
+        span {
+            margin-left: 1.3rem;
+            color: #fff;
+
+            font-size: 2.5rem;
+            font-weight: 700;
+        }
+
+    }
+
+    //nav items
+    ul {
+
+        position: absolute;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        top: calc(#{$header-heigth} / 2);
+
+        margin: 0;
+        padding: 0;
+
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+
+        font-size: 1.4rem;
+        font-style: normal;
+        color: #fff;
+        gap: 1.5rem;
+
+        li {
+
+            cursor: pointer;
+
+            &:hover {
+                aside {
+                    visibility: visible;
+                }
+            }
+
+            aside {
+                z-index: 3;
+
+                visibility: hidden;
+
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: flex-start;
+
+                padding: 1rem;
+                gap: 1rem;
+
+                padding-top: 3rem;
+
+                position: absolute;
+
+                background-color: $background-primary-color;
+
+                width: 25.5rem;
+
+                span {
+                    display: flex;
+                    flex-direction: row;
+                    align-items: center;
+                    padding: 3px 10px;
+                    gap: 10px;
+
+                    width: 100%;
+
+                    font-size: 1.3rem;
+
+                    i {
+                        margin-left: auto;
+                        color: #DAD7CD;
+                    }
+
+                    &:hover {
+                        color: #fff;
+                        font-weight: 700;
+                    }
+
+                }
+
+            }
+
+        }
+
+    }
+
+}
+
+main {
+    z-index: -1;
+    position: fixed;
+
+    margin-left: $nav-width;
+
+    width: calc(100% - #{$nav-width});
+
+    padding: 2rem;
+
+    height: 90%;
+
+    font-size: 1.4rem;
+
+    overflow: hidden;
+    overflow-y: scroll;
+
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+
+    header ul {
+        left: 57.5%;
+        padding: 0 .45rem;
+
+        aside {
+            width: 23.5rem !important;
+        }
+
+        :last-child aside {
+            right: 0;
+        }
+    }
+}
+
+@media (max-width: 431px) {
+
+    header {
+
+        background-color: #fff;
+
+        .title {
+            button {
+                display: none;
+            }
+
+            span {
+                color: $background-primary-color;
+            }
+
+            i {
+                display: initial;
+
+                font-size: 3rem;
+                color: #3A5A40;
+            }
+        }
+
+        aside {
+
+            &:nth-child(2) {
+                box-shadow: inset 0px 4px 4px rgba(0, 0, 0, 0.1);
+                // position: fixed;
+
+                white-space: nowrap;
+                position: relative;
+                overflow-x: scroll;
+                overflow-y: hidden;
+                -webkit-overflow-scrolling: touch;
+
+                button {
+                    font-size: 3rem;
+                    position: fixed;
+
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+
+                    top: calc($header-heigth + 0rem);
+                    height: 6rem;
+
+                    color: #000;
+
+                    width: 2.7rem;
+
+                    &:first-child {
+                        left: 0rem;
+                    }
+
+                    &:last-child {
+                        right: 0;
+                    }
+
+                    background-color: #fff;
+                    border: none;
+                    outline: none;
+
+                    i {
+                        font-size: 2rem;
+                    }
+
+                }
+
+                ul {
+                    background-color: #fff;
+                    color: #000;
+
+                    padding: 2rem 0;
+
+                    position: fixed;
+                    width: 90%;
+
+                    top: calc($header-heigth + 2.9rem);
+                    left: 50%;
+                    right: 50%;
+
+                    justify-content: start;
+
+                    -ms-overflow-style: none;
+                    scrollbar-width: none;
+
+                    &::-webkit-scrollbar {
+                        display: none;
+                    }
+
+                    li {
+
+                        aside {
+                            display: none;
+                            position: fixed;
+                            background-color: #fff;
+                            right: -2.65rem;
+                            width: 100vw !important;
+                            z-index: 2;
+
+
+                            top: 6rem;
+                        }
+
+
+
+                        &:hover {
+                            aside {
+                                display: flex;
+                            }
+                        }
+
+                    }
+
+                }
+
+            }
+
+        }
+
+
+    }
+
+    nav {
+        position: fixed;
+        transition: 0.5s;
+
+        overflow-x: hidden;
+    }
+
+    main {
+        margin-left: 0;
+        top: calc($header-heigth + 6rem);
+        width: 100%;
+
+        padding-bottom: 5rem;
+    }
+
+}
+

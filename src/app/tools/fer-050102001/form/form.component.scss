@@ -1,0 +1,59 @@
+@import 'grid-utils';
+
+ge-card {
+
+  .grid-1 {
+    display: grid;
+    grid-template-columns: repeat(4, col(2)) repeat(2, col(1)) col(2);
+    margin-bottom: $margin-default;
+    gap: $gap;
+  }
+
+  .grid-2 {
+    display: grid;
+    grid-template-columns: col(2) col(5) col(1);
+    margin-bottom: $margin-default;
+    gap: $gap;
+    justify-content: end;
+    margin-right: col(4);
+  }
+
+  .grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, col(2));
+    margin-bottom: $margin-default;
+    gap: $gap;
+    margin-left: col(4.1);
+  }
+
+  .grid-4 {
+    display: grid;
+    grid-template-columns: repeat(2, col(2)) repeat(2, col(1));
+    margin-bottom: $margin-default;
+    gap: $gap;
+    margin-left: col(4.1);
+  }
+
+  @media only screen and (max-width: 431px) {
+    @for $i from 1 through 4 {
+      .grid-#{$i} {
+        margin: 0 !important;
+      }
+    }
+
+  }
+
+  .grid-5 {
+    display: grid;
+    grid-template-columns: col(2) col(4) col(1);
+    margin-bottom: $margin-default;
+    gap: $gap;
+  }
+
+  .grid-6 {
+    display: grid;
+    grid-template-columns: repeat(3, col(3));
+    margin-bottom: $margin-default;
+    gap: $gap;
+  }
+}

@@ -1,0 +1,1648 @@
+{
+   "vendedores": [
+      {
+         "cpId": 1,
+         "cpRazaoSoc": "João da Silva"
+      },
+      {
+         "cpId": 2,
+         "cpRazaoSoc": "Maria Santos"
+      },
+      {
+         "cpId": 3,
+         "cpRazaoSoc": "Pedro Oliveira"
+      },
+      {
+         "cpId": 4,
+         "cpRazaoSoc": "Ana Souza"
+      },
+      {
+         "cpId": 5,
+         "cpRazaoSoc": "Lucas Rodrigues"
+      },
+      {
+         "cpId": 6,
+         "cpRazaoSoc": "Juliana Alves"
+      },
+      {
+         "cpId": 7,
+         "cpRazaoSoc": "Gustavo Ferreira"
+      },
+      {
+         "cpId": 8,
+         "cpRazaoSoc": "Carla Pereira"
+      },
+      {
+         "cpId": 9,
+         "cpRazaoSoc": "Rafael Santos"
+      },
+      {
+         "cpId": 10,
+         "cpRazaoSoc": "Amanda Silva"
+      },
+      {
+         "cpId": 11,
+         "cpRazaoSoc": "Marcos Oliveira"
+      },
+      {
+         "cpId": 12,
+         "cpRazaoSoc": "Isabela Souza"
+      },
+      {
+         "cpId": 13,
+         "cpRazaoSoc": "Fernando Almeida"
+      },
+      {
+         "cpId": 14,
+         "cpRazaoSoc": "Luana Martins"
+      },
+      {
+         "cpId": 15,
+         "cpRazaoSoc": "Thiago Rodrigues"
+      },
+      {
+         "cpId": 16,
+         "cpRazaoSoc": "Camila Gomes"
+      },
+      {
+         "cpId": 17,
+         "cpRazaoSoc": "Luciano Silva"
+      },
+      {
+         "cpId": 18,
+         "cpRazaoSoc": "Bianca Oliveira"
+      },
+      {
+         "cpId": 19,
+         "cpRazaoSoc": "Eduardo Alves"
+      },
+      {
+         "cpId": 20,
+         "cpRazaoSoc": "Larissa Ferreira"
+      }
+   ],
+   "cod-cidade": [],
+   "fer-017": [
+      {
+         "cpId": 1,
+         "cpTipoPessoa": 0,
+         "cpSituacao": 0,
+         "cpRazaoSoc": "Keyane Alves",
+         "cpFantasia": null,
+         "cpContatoNome": null,
+         "cpContatoFone": null,
+         "cpCnpjOuCpf": null,
+         "cpInscEst": null,
+         "cpInscMun": null,
+         "cpIdCrtCadcrtResumido": {
+            "crtId": 1,
+            "crtNome": "crt01"
+         },
+         "cpCep": null,
+         "cpEndereco": null,
+         "cpNumero": null,
+         "cpCondominio": null,
+         "cpComplemento": null,
+         "cpReferencia": null,
+         "cpIdRegiaoCadregiaoResumido": {
+            "crId": 1,
+            "crNomeRegiao": "REGIAO 01"
+         },
+         "cpIdQuadranteCadquadranteResumido": {
+            "cqId": 1,
+            "cqNome": "QUADRANTE 01"
+         },
+         "cpDtAberturaOuNasc": null,
+         "cpConsumidorFinal": 0,
+         "cpEmail": null,
+         "cpSite": null,
+         "eventos": null,
+         "cpDathorInc": null,
+         "cpCodusrInc": 0,
+         "cpOrigemInc": null,
+         "cpDathorUeve": "2023-07-12T09:06:19.000+0000",
+         "cpCodusrUeve": 1,
+         "cpOrigemUeve": null,
+         "cpIdBairroCadbaiResumido": {
+            "cbId": 1,
+            "cbNome": "bairro01"
+         },
+         "cpIdCnaeCadcnaeResumido": {
+            "cnaeId": 1,
+            "cnaeCodcnae": "01",
+            "cnaeNome": "01",
+            "cnaeCodservPrinc": "01"
+         },
+         "cpIdLocCadlocResumido": {
+            "lId": 2,
+            "lNome": "Goiania",
+            "lEstado": "GO",
+            "lCodibge": null,
+            "lCodpref": null,
+            "lEstadoCadufResumido": {
+               "ufId": 2,
+               "ufSigla": "GO",
+               "ufNomeEstado": "ESTADO DE GOIAS",
+               "ufNomeCapital": "GOIANIA",
+               "ufCodigoIbge": " 0",
+               "ufIdRegiao": 5,
+               "ufIdPaisCadpaisResumido": {
+                  "cpId": 1059,
+                  "cpNome": "BRASIL NOVO 01"
+               }
+            }
+         },
+         "cpIdVendCadpessoasResumido": {
+            "cpId": 1,
+            "cpRazaoSoc": "pesssoa 01 teste",
+            "cpFantasia": null,
+            "cpContatoFone": null,
+            "cpCnpjOuCpf": null,
+            "cpIdLocCadlocResumido": {
+               "lId": 2,
+               "lNome": "Goiania",
+               "lEstado": "GO",
+               "lCodibge": null,
+               "lCodpref": null,
+               "lEstadoCadufResumido": {
+                  "ufId": 2,
+                  "ufSigla": "GO",
+                  "ufNomeEstado": "ESTADO DE GOIAS",
+                  "ufNomeCapital": "GOIANIA",
+                  "ufCodigoIbge": " 0",
+                  "ufIdRegiao": 5,
+                  "ufIdPaisCadpaisResumido": {
+                     "cpId": 1059,
+                     "cpNome": "BRASIL NOVO 01"
+                  }
+               }
+            }
+         },
+         "cpIdZonaCadzonaResumido": {
+            "czId": 1,
+            "czNome": "ZONA 01"
+         },
+         "cadpessoasFat": {
+            "cpfIdPessoa": 1,
+            "cpfTipoFrete": 1,
+            "cpfIdCrtCadcrtResumido": {
+               "crtId": 4,
+               "crtNome": "Nome do Crt"
+            },
+            "cpfConsFinal": 0,
+            "cpfIsento": 0,
+            "cpfAliquotaEspecial": 0,
+            "cpfDescEsp": 0,
+            "cpfLimCred": 0,
+            "cpfBloqVendasAPrazo": 0,
+            "cpfBloqConvenios": 0,
+            "cpfIdCcuCredCadccuContasResumido": {
+               "ccId": 1,
+               "ccCodigo": "5",
+               "ccNome": "CENTRO DE CUSTO 01",
+               "ccNatdc": "C"
+            },
+            "cpfIdCcuDebCadccuContasResumido": {
+               "ccId": 1,
+               "ccCodigo": "5",
+               "ccNome": "CENTRO DE CUSTO 01",
+               "ccNatdc": "C"
+            },
+            "cpfIdContaCadcaixaContasResumido": {
+               "ccId": 1,
+               "ccNome": "caixa 01",
+               "ccIdBanco": 0
+            },
+            "cpfIdConvCadpessoasResumido": {
+               "cpId": 1,
+               "cpRazaoSoc": "pesssoa 01 teste",
+               "cpFantasia": null,
+               "cpContatoFone": null,
+               "cpCnpjOuCpf": null,
+               "cpIdLocCadlocResumido": {
+                  "lId": 2,
+                  "lNome": "Goiania",
+                  "lEstado": "GO",
+                  "lCodibge": null,
+                  "lCodpref": null,
+                  "lEstadoCadufResumido": {
+                     "ufId": 2,
+                     "ufSigla": "GO",
+                     "ufNomeEstado": "ESTADO DE GOIAS",
+                     "ufNomeCapital": "GOIANIA",
+                     "ufCodigoIbge": " 0",
+                     "ufIdRegiao": 5,
+                     "ufIdPaisCadpaisResumido": {
+                        "cpId": 1059,
+                        "cpNome": "BRASIL NOVO 01"
+                     }
+                  }
+               }
+            },
+            "cpfIdDepCredCaddptoContasResumido": {
+               "dcId": 1,
+               "dcNome": "DEPARTAMENTO 01"
+            },
+            "cpfIdDepDebCaddptoContasResumido": {
+               "dcId": 1,
+               "dcNome": "DEPARTAMENTO 01"
+            },
+            "cpfIdPlanoContasCredCadplanoContasResumido": null,
+            "cpfIdPlanoContasDebCadplanoContasResumido": null,
+            "cpfIdPoliticaVendasCadpoliticaVendasResumido": {
+               "cpvId": 1,
+               "cpvNome": "POLITICA VENDAS 01"
+            },
+            "cpfIdSetorCredCadsetorContasResumido": {
+               "cscId": 1,
+               "cscNome": "SETOR CONTAS 01"
+            },
+            "cpfIdSetorDebCadsetorContasResumido": {
+               "cscId": 1,
+               "cscNome": "SETOR CONTAS 01"
+            },
+            "cpfIdTraCadpessoasResumido": {
+               "cpId": 1,
+               "cpRazaoSoc": "pesssoa 01 teste",
+               "cpFantasia": null,
+               "cpContatoFone": null,
+               "cpCnpjOuCpf": null,
+               "cpIdLocCadlocResumido": {
+                  "lId": 2,
+                  "lNome": "Goiania",
+                  "lEstado": "GO",
+                  "lCodibge": null,
+                  "lCodpref": null,
+                  "lEstadoCadufResumido": {
+                     "ufId": 2,
+                     "ufSigla": "GO",
+                     "ufNomeEstado": "ESTADO DE GOIAS",
+                     "ufNomeCapital": "GOIANIA",
+                     "ufCodigoIbge": " 0",
+                     "ufIdRegiao": 5,
+                     "ufIdPaisCadpaisResumido": {
+                        "cpId": 1059,
+                        "cpNome": "BRASIL NOVO 01"
+                     }
+                  }
+               }
+            }
+         },
+         "cadpessoasLicencas": [
+            {
+               "cplId": 3,
+               "cplIdPessoa": 1,
+               "cplNome": "licenca01_ASLTERADO",
+               "cplIdLicencacadlicencasResumido": {
+                  "lcId": 1,
+                  "lcTipo": "ANVISA",
+                  "lcExpedidor": "_"
+               },
+               "cplNumLicencas": "123",
+               "cplDtvcto": null
+            },
+            {
+               "cplId": 8,
+               "cplIdPessoa": 1,
+               "cplNome": "licenca02 novasss ",
+               "cplIdLicencacadlicencasResumido": {
+                  "lcId": 2,
+                  "lcTipo": "VISA",
+                  "lcExpedidor": "_"
+               },
+               "cplNumLicencas": "123",
+               "cplDtvcto": null
+            }
+         ],
+         "cadpessoasDadospessoa": {
+            "cpdIdPessoa": 1,
+            "cpdNome": "nome pessoa 01",
+            "cpdTelefone": "(62) 99653-7196",
+            "cpdProfissao": "PROFISSAO 01 TESTE",
+            "cpdEmpresa": "EMPRESA 01",
+            "cpdDtNasc": "1969-09-09T21:00:00.000+0000",
+            "cpdCpf": "469.562.121-53",
+            "cpdRgEmissor": "1.534.334 SSP-GO",
+            "cpdHabilitacao": "94394.44",
+            "cpdCtps": "6469",
+            "cpdCjNome": "ESPOSA TESTE 01",
+            "cpdCjFone": "(62) 99653-7196",
+            "cpdCjProfissao": "EMPRESARIA",
+            "cpdCjEmpresa": "INTERSYS",
+            "cpdCjDtNasc": "1969-09-09T21:00:00.000+0000",
+            "cpdCjCpf": "469.562.121-53",
+            "cpdCjRgEmissor": "4646546",
+            "cpdCjHabilitacao": "55454545",
+            "cpdCjCtps": "12112"
+         },
+         "cadpessoasClassificacao": {
+            "cpcIdPessoa": 1,
+            "cpcIdClassif": 2,
+            "cadclasPessoasResumido": {
+               "ccId": 2,
+               "ccNome": "CLASSIFICACAO PESOAS 02",
+               "ccIdCatCadcategoriaPessoasResumido": {
+                  "ctpId": 1,
+                  "ctpNome": "categoria 01"
+               },
+               "ccIdGrupoCadgruPessoasResumido": {
+                  "gpId": 1,
+                  "gpNome": "GRUPO DE PESSOAS 01"
+               },
+               "ccIdRamoAtvCadramoAtivPessoasResumido": {
+                  "rapId": 1,
+                  "rapNome": "RAMO 01 PESSOAS"
+               },
+               "ccIdSubCatCadsubCategoriaPessoasResumido": {
+                  "scpId": 2,
+                  "scpNome": "sub-categoria 2"
+               },
+               "ccIdSubGrupoCadsubGrupoPessoasResumido": {
+                  "sgpId": 1,
+                  "sgpNome": "SUB-GRUPO DE PESSOAS 01"
+               }
+            }
+         },
+         "cadpessoasObs": {
+            "cpoObs": "observacao01"
+         },
+         "cadpessoasDoc": [
+            {
+               "cpdId": 2,
+               "cpdIdCadpessoas": 1,
+               "cpdTipoDocumento": 1,
+               "cpdNome": "/2/202307/LRS_FERRAGENS.PDF_1688734018374.PDF",
+               "cpdDtVcto": null,
+               "cpdFormato": "pdf",
+               "cpdObs": "frederico teste",
+               "cpdUrl": "static//2/202307/LRS_FERRAGENS.PDF_1688734018374.PDF"
+            },
+            {
+               "cpdId": 3,
+               "cpdIdCadpessoas": 1,
+               "cpdTipoDocumento": 1,
+               "cpdNome": "/2/202307/LRS_FERRAGENS.PDF_1688737449203.PDF",
+               "cpdDtVcto": null,
+               "cpdFormato": "pdf",
+               "cpdObs": "frederico teste",
+               "cpdUrl": "static//2/202307/LRS_FERRAGENS.PDF_1688737449203.PDF"
+            }
+         ],
+         "cadpessoasRede": {
+            "rpIdPessoa": 1,
+            "rpIdRedeCadredePessoasResumido": {
+               "rpId": 2,
+               "rpNome": "REDE DE PESSOAS 02"
+            }
+         },
+         "cadpessoasVendedor": [],
+         "cadpessoasTipos": [],
+         "cadpessoasRefpessoal": [
+            {
+               "cprpId": 6,
+               "cprpIdPessoa": 1,
+               "cprpNome": "ref pessoal 021111",
+               "cprpCelular": "(62) 99653-7196",
+               "cprpTelefone": "(62) 99653-7196",
+               "cprpObs": "obs 02"
+            },
+            {
+               "cprpId": 1,
+               "cprpIdPessoa": 1,
+               "cprpNome": "ref pessoal 01 alterado",
+               "cprpCelular": "(62) 99653-7196",
+               "cprpTelefone": "(62) 99653-7196",
+               "cprpObs": "obs 01"
+            }
+         ],
+         "cadpessoasRefcom": [
+            {
+               "cprcId": 4,
+               "cprcIdPessoa": 1,
+               "cprcNome": "ref com 02 novo11",
+               "cprcContato": "contao 01",
+               "cprcTelefone": "(62) 99653-7196",
+               "cprcObs": "obs 01"
+            },
+            {
+               "cprcId": 3,
+               "cprcIdPessoa": 1,
+               "cprcNome": "ref com 02 novo",
+               "cprcContato": "contao 01",
+               "cprcTelefone": "(62) 99653-7196",
+               "cprcObs": "obs 01"
+            },
+            {
+               "cprcId": 2,
+               "cprcIdPessoa": 1,
+               "cprcNome": "ref com 01_alterado",
+               "cprcContato": "contao 01",
+               "cprcTelefone": "(62) 99653-7196",
+               "cprcObs": "obs 01"
+            },
+            {
+               "cprcId": 6,
+               "cprcIdPessoa": 1,
+               "cprcNome": "ref com 02 novo121",
+               "cprcContato": "contao 01",
+               "cprcTelefone": "(62) 99653-7196",
+               "cprcObs": "obs 01"
+            }
+         ],
+         "cadpessoasRefban": [
+            {
+               "prbId": 2,
+               "prbIdPessoa": 1,
+               "prbAgencia": "agencia 01_aterado",
+               "prbConta": "conta01",
+               "prbGerente": "gerente 01",
+               "prbTelefone": "(62) 99653-7196",
+               "prbObs": "observacoes",
+               "prbIdBancoCadbcoResumido": {
+                  "bId": 1,
+                  "bNome": "nome 01",
+                  "bSite": "site.com.br"
+               }
+            },
+            {
+               "prbId": 3,
+               "prbIdPessoa": 1,
+               "prbAgencia": "agencia 01_novo",
+               "prbConta": "conta01",
+               "prbGerente": "gerente 01",
+               "prbTelefone": "(62) 99653-7196",
+               "prbObs": "observacoes",
+               "prbIdBancoCadbcoResumido": {
+                  "bId": 2,
+                  "bNome": "nome 02",
+                  "bSite": "site.com.br2"
+               }
+            }
+         ],
+         "cadpessoasRedeSocial": [
+            {
+               "rsId": 3,
+               "rsIdPessoa": 1,
+               "rsIdRedeCadredeSocialResumido": {
+                  "rsId": 2,
+                  "rsNome": "INSTAGRAM"
+               },
+               "rsEndereco": "redesocial@2nova.com.br"
+            },
+            {
+               "rsId": 1,
+               "rsIdPessoa": 1,
+               "rsIdRedeCadredeSocialResumido": {
+                  "rsId": 1,
+                  "rsNome": "TWITTER"
+               },
+               "rsEndereco": "redesocial@redesocial_alterado.com.br"
+            }
+         ],
+         "cadpessoasContato": [
+            {
+               "cpcId": 2,
+               "cpcIdPessoa": 1,
+               "cpcNome": "contato novo 01 mas ja antigo",
+               "cpcEmail": "e-mail novo 01",
+               "cpcTelefone": null,
+               "cpcCargo": null
+            },
+            {
+               "cpcId": 4,
+               "cpcIdPessoa": 1,
+               "cpcNome": "lindoamr novo",
+               "cpcEmail": "emaiovogmail.com",
+               "cpcTelefone": "(62) 99653-7196",
+               "cpcCargo": "cargonovo"
+            },
+            {
+               "cpcId": 3,
+               "cpcIdPessoa": 1,
+               "cpcNome": "lindoamr 85c_alterado",
+               "cpcEmail": "email85c@gmail.com",
+               "cpcTelefone": "(62) 99653-7196",
+               "cpcCargo": "cargo85c"
+            },
+            {
+               "cpcId": 1,
+               "cpcIdPessoa": 1,
+               "cpcNome": "contato 01 nova alteracao",
+               "cpcEmail": "email85a@gmail.com",
+               "cpcTelefone": "(62) 99653-7196",
+               "cpcCargo": "cargo85a"
+            }
+         ],
+         "cadpessoasSocios": [
+            {
+               "cpsId": 1,
+               "cpsIdPessoa": 1,
+               "cpsCpf": "469.562.121-53",
+               "cpsNome": "SOCIO TESTE",
+               "cpsEmail": "EMAIL SOCIO TESTE",
+               "cpsIdCargoCadcargoResumido": {
+                  "cgId": 2,
+                  "cgNome": "cargo 02"
+               },
+               "cpsTelefone": "(62) 99653-7196",
+               "cpsAssinaConjunto": 0,
+               "cpsDtNasc": null,
+               "cpsQuota": 0
+            }
+         ],
+         "cadpessoasEnderecos": [
+            {
+               "cpeId": 1,
+               "cpeIdPessoa": 1,
+               "cpeTipoEndereco": 0,
+               "cpeCep": "74305-110",
+               "cpeLogradouro": "endereco_alterado",
+               "cpeNumero": "482",
+               "cpeCondominio": "condominio",
+               "cpeComplemento": "complemento",
+               "cpeReferencia": "referencia",
+               "cpeEmail": "emain@teste.com",
+               "cpeSite": "www.site.com.br",
+               "cpeIdBairrocadbaiResumido": {
+                  "cbId": 1,
+                  "cbNome": "bairro01"
+               },
+               "cpeIdLocCadbaiCadlocResumido": {
+                  "lId": 2,
+                  "lNome": "Goiania",
+                  "lEstado": "GO",
+                  "lCodibge": null,
+                  "lCodpref": null,
+                  "lEstadoCadufResumido": {
+                     "ufId": 2,
+                     "ufSigla": "GO",
+                     "ufNomeEstado": "ESTADO DE GOIAS",
+                     "ufNomeCapital": "GOIANIA",
+                     "ufCodigoIbge": " 0",
+                     "ufIdRegiao": 5,
+                     "ufIdPaisCadpaisResumido": {
+                        "cpId": 1059,
+                        "cpNome": "BRASIL NOVO 01"
+                     }
+                  }
+               },
+               "cpeIdZonaCadzonaResumido": {
+                  "czId": 1,
+                  "czNome": "ZONA 01"
+               },
+               "cpeIdRegiaoCadregiaoResumido": {
+                  "crId": 1,
+                  "crNomeRegiao": "REGIAO 01"
+               },
+               "cpeIdQuadranteResumido": {
+                  "cqId": 1,
+                  "cqNome": "QUADRANTE 01"
+               }
+            },
+            {
+               "cpeId": 2,
+               "cpeIdPessoa": 1,
+               "cpeTipoEndereco": 1,
+               "cpeCep": "74305-110",
+               "cpeLogradouro": "endereco_novo",
+               "cpeNumero": "482",
+               "cpeCondominio": "condominio",
+               "cpeComplemento": "complemento",
+               "cpeReferencia": "referencia",
+               "cpeEmail": "emain@teste.com",
+               "cpeSite": "www.site.com.br",
+               "cpeIdBairrocadbaiResumido": {
+                  "cbId": 1,
+                  "cbNome": "bairro01"
+               },
+               "cpeIdLocCadbaiCadlocResumido": {
+                  "lId": 2,
+                  "lNome": "Goiania",
+                  "lEstado": "GO",
+                  "lCodibge": null,
+                  "lCodpref": null,
+                  "lEstadoCadufResumido": {
+                     "ufId": 2,
+                     "ufSigla": "GO",
+                     "ufNomeEstado": "ESTADO DE GOIAS",
+                     "ufNomeCapital": "GOIANIA",
+                     "ufCodigoIbge": " 0",
+                     "ufIdRegiao": 5,
+                     "ufIdPaisCadpaisResumido": {
+                        "cpId": 1059,
+                        "cpNome": "BRASIL NOVO 01"
+                     }
+                  }
+               },
+               "cpeIdZonaCadzonaResumido": {
+                  "czId": 1,
+                  "czNome": "ZONA 01"
+               },
+               "cpeIdRegiaoCadregiaoResumido": {
+                  "crId": 1,
+                  "crNomeRegiao": "REGIAO 01"
+               },
+               "cpeIdQuadranteResumido": {
+                  "cqId": 1,
+                  "cqNome": "QUADRANTE 01"
+               }
+            }
+         ],
+         "cadpessoasCnae": [],
+         "cadpessoasFuncDep": [
+            {
+               "fpId": 1,
+               "fpNome": "dependente 01",
+               "fpDtNasc": null,
+               "fpCartorio": null,
+               "fpRegistroNro": null,
+               "fpRegistroLivro": null,
+               "fpRegistroPag": null,
+               "fpParentesco": null
+            }
+         ]
+      },
+      {
+         "cpId": 2,
+         "cpTipoPessoa": 0,
+         "cpSituacao": 0,
+         "cpRazaoSoc": "pessoa 02 lobo",
+         "cpFantasia": null,
+         "cpContatoNome": null,
+         "cpContatoFone": null,
+         "cpCnpjOuCpf": null,
+         "cpInscEst": null,
+         "cpInscMun": null,
+         "cpIdCrtCadcrtResumido": null,
+         "cpCep": null,
+         "cpEndereco": null,
+         "cpNumero": null,
+         "cpCondominio": null,
+         "cpComplemento": null,
+         "cpReferencia": null,
+         "cpIdRegiaoCadregiaoResumido": null,
+         "cpIdQuadranteCadquadranteResumido": null,
+         "cpDtAberturaOuNasc": null,
+         "cpConsumidorFinal": 0,
+         "cpEmail": null,
+         "cpSite": null,
+         "eventos": null,
+         "cpDathorInc": null,
+         "cpCodusrInc": 0,
+         "cpOrigemInc": null,
+         "cpDathorUeve": null,
+         "cpCodusrUeve": 0,
+         "cpOrigemUeve": null,
+         "cpIdBairroCadbaiResumido": null,
+         "cpIdCnaeCadcnaeResumido": null,
+         "cpIdLocCadlocResumido": null,
+         "cpIdVendCadpessoasResumido": null,
+         "cpIdZonaCadzonaResumido": null,
+         "cadpessoasFat": null,
+         "cadpessoasLicencas": [],
+         "cadpessoasDadospessoa": null,
+         "cadpessoasClassificacao": null,
+         "cadpessoasObs": null,
+         "cadpessoasDoc": [],
+         "cadpessoasRede": null,
+         "cadpessoasVendedor": [],
+         "cadpessoasTipos": [],
+         "cadpessoasRefpessoal": [],
+         "cadpessoasRefcom": [],
+         "cadpessoasRefban": [],
+         "cadpessoasRedeSocial": [],
+         "cadpessoasContato": [],
+         "cadpessoasSocios": [],
+         "cadpessoasEnderecos": [],
+         "cadpessoasCnae": [],
+         "cadpessoasFuncDep": []
+      }
+   ],
+   "fer-018": [
+      {
+         "cpId": 1,
+         "cp_tipo_pessoa": 0,
+         "cp_status": 1,
+         "cp_situacao": 0,
+         "cpRazaoSoc": "Chic Boutique",
+         "cp_fantasia": "LunaMágica Eventos",
+         "cp_contato": "João da Silva",
+         "cp_telefone": "(11) 9876-5432",
+         "cp_vendedor": 2,
+         "cp_cnpj_ou_cpf": "123.456.789-01",
+         "cp_insc_est": "987654321",
+         "cp_insc_mun": "123456789",
+         "cp_crt": 1,
+         "cp_cnae_ou_principal": "Comércio Varejista",
+         "cp_cep": "01234-567",
+         "cp_endereco": "Rua Fictícia, 123",
+         "cp_numero": "123",
+         "cp_bairro": "Centro",
+         "cp_condominio": null,
+         "cp_complemento": "Sala 2",
+         "cp_referencia": "Ao lado do banco",
+         "cp_cod_cidade": "12345",
+         "cp_cidade": "Cidade Fictícia",
+         "cp_uf": "UF",
+         "cp_pais": "Brasil",
+         "cp_zona": "Urbana",
+         "cp_regiao": "Sudeste",
+         "cp_quadrante": "Nordeste",
+         "cp_email": "joao.silva@example.com",
+         "cp_site": "www.joaosilva.com",
+         "informacoes_fiscais": [
+            {
+               "cadpessoasTipos": "Pessoa Física",
+               "cadTpPessoas": "Alvares Pães"
+            },
+            {
+               "cadpessoasTipos": "Pessoa Física",
+               "cadTpPessoas": "Alvares Pães"
+            },
+            {
+               "cadpessoasTipos": "Pessoa Física",
+               "cadTpPessoas": "Alvares Pães"
+            },
+            {
+               "cadpessoasTipos": "Pessoa Física",
+               "cadTpPessoas": "Alvares Pães"
+            }
+         ]
+      },
+      {
+         "cpId": 2,
+         "cp_tipo_pessoa": 1,
+         "cp_status": 1 ,
+         "cp_situacao": 1,
+         "cpRazaoSoc": "Empresa XYZ LTDA",
+         "cp_fantasia": "SuperTech",
+         "cp_contato": "Maria Santos",
+         "cp_telefone": "(21) 98765-4321",
+         "cp_vendedor": 1,
+         "cp_cnpj_ou_cpf": "12.345.678/0001-90",
+         "cp_insc_est": "123456789",
+         "cp_insc_mun": "987654321",
+         "cp_crt": 2,
+         "cp_cnae_ou_principal": "Desenvolvimento de Software",
+         "cp_cep": "54321-098",
+         "cp_endereco": "Av. Fictícia, 456",
+         "cp_numero": "789",
+         "cp_bairro": "Bairro Feliz",
+         "cp_condominio": null,
+         "cp_complemento": "Andar 3",
+         "cp_referencia": "Próximo à praça",
+         "cp_cod_cidade": "54321",
+         "cp_cidade": "Cidade Imaginária",
+         "cp_uf": "RJ",
+         "cp_pais": "Brasil",
+         "cp_zona": "Urbana",
+         "cp_regiao": "Sudeste",
+         "cp_quadrante": "Sudeste",
+         "cp_email": "contato@supertech.com",
+         "cp_site": "www.supertech.com"
+      }
+   ],
+   "fer-019": [
+      {
+         "cpId": 1,
+         "cpRazaoSoc": "Razão social",
+         "cp_staus": 0,
+         "cp_situacao": 1,
+         "cp_nome": "João da Silva",
+         "cp_tel_pessoal": "(11) 98765-4321",
+         "cp_profissao": "Engenheiro",
+         "cpempresa": "Empresa A",
+         "cp_data_nascimento": "1999-04-20",
+         "cp_cpf": "123.456.789-01",
+         "cp_rg_numero": "12.345.678-9",
+         "cp_func_habilitacao_nro": "ABC123",
+         "cp_carteira_trabalho": "9876543210",
+         "cp_conjuge_nome": "Maria Oliveira",
+         "cp_conjuge_telefone": "(11) 99876-5432",
+         "cp_conjuge_profissao": "Advogada",
+         "cp_conjuge_empresa": "Empresa B",
+         "cp_conjuge_data_nascimento": "1987-08-25",
+         "cp_conjuge_cpf": "987.654.321-09",
+         "cp_conjuge_rg_emissor": "78.901.234-5",
+         "cp_conjuge_habilitacao": "XYZ456",
+         "cp_conjuge_carteira_trabalho": "0123456789"
+      },
+      {
+         "cpId": 2,
+         "cp_nome": "Ana Oliveira",
+         "cp_tel_pessoal": "(21) 98765-4321",
+         "cp_profissao": "Médica",
+         "cpempresa": "Hospital C",
+         "cp_data_nascimento": "1990-12-15",
+         "cp_cpf": "987.654.321-09",
+         "cp_rg_numero": "98.765.432-1",
+         "cp_func_habilitacao_nro": "DEF789",
+         "cp_carteira_trabalho": "0123456789",
+         "cp_conjuge_nome": "Pedro Santos",
+         "cp_conjuge_telefone": "(21) 99876-5432",
+         "cp_conjuge_profissao": "Engenheiro Civil",
+         "cp_conjuge_empresa": "Empresa D",
+         "cp_conjuge_data_nascimento": "1988-04-03",
+         "cp_conjuge_cpf": "456.789.012-34",
+         "cp_conjuge_rg_emissor": "23.456.789-0",
+         "cp_conjuge_habilitacao": "GHI012",
+         "cp_conjuge_carteira_trabalho": "3456789012"
+      }
+   ],
+   "fer-020": [
+      {
+         "id": 1,
+         "cpId": 1,
+         "cpRazaoSoc": "Pedro Santos",
+         "cp_staus": 0,
+         "cp_situacao": 1,
+         "contatos": [
+            {
+               "cpcNome": "João da Silva",
+               "cpcTelefone": "(11) 98765-4321",
+               "cpcEmail": "joao.silva@email.com",
+               "cpcCargo": "Analista de Vendas"
+            },
+            {
+               "cpcNome": "Maria Oliveira",
+               "cpcTelefone": "(21) 99876-5432",
+               "cpcEmail": "maria.oliveira@email.com",
+               "cpcCargo": "Gerente de Recursos Humanos"
+            },
+            {
+               "cpcNome": "Pedro Souza",
+               "cpcTelefone": "(31) 98765-1234",
+               "cpcEmail": "pedro.souza@email.com",
+               "cpcCargo": "Assistente Administrativo"
+            },
+            {
+               "cpcNome": "Ana Pereira",
+               "cpcTelefone": "(41) 98888-5678",
+               "cpcEmail": "ana.pereira@email.com",
+               "cpcCargo": "Coordenadora de Marketing"
+            },
+            {
+               "cpcNome": "Luiz Santos",
+               "cpcTelefone": "(51) 98765-4321",
+               "cpcEmail": "luiz.santos@email.com",
+               "cpcCargo": "Analista Financeiro"
+            },
+            {
+               "cpcNome": "Carla Rodrigues",
+               "cpcTelefone": "(12) 98765-4321",
+               "cpcEmail": "carla.rodrigues@email.com",
+               "cpcCargo": "Engenheira de Produção"
+            },
+            {
+               "cpcNome": "Breno",
+               "cpcEmail": "123",
+               "cpcTelefone": "123",
+               "cpcCargo": "123",
+               "cp_button": 1
+            },
+            {
+               "cpcNome": "123",
+               "cpcEmail": "123",
+               "cpcTelefone": "123",
+               "cpcCargo": "321",
+               "cp_button": 2
+            },
+            {
+               "cpcNome": "321",
+               "cpcEmail": "123",
+               "cpcTelefone": "123",
+               "cpcCargo": "123",
+               "cp_button": 1
+            },
+            {
+               "cpcNome": "asd",
+               "cpcEmail": "asd",
+               "cpcTelefone": "",
+               "cpcCargo": "asd",
+               "cp_button": 2
+            }
+         ]
+      },
+      {
+         "cpId": 2,
+         "cpRazaoSoc": "Pedro Santos",
+         "cp_staus": 0,
+         "cp_situacao": 1,
+         "contatos": [
+            {
+               "cpcNome": "João da Silva",
+               "cpcTelefone": "(11) 98765-4321",
+               "cpcEmail": "joao.silva@email.com",
+               "cpcCargo": "Analista de Vendas"
+            },
+            {
+               "cpcNome": "Maria Oliveira",
+               "cpcTelefone": "(21) 99876-5432",
+               "cpcEmail": "maria.oliveira@email.com",
+               "cpcCargo": "Gerente de Recursos Humanos"
+            },
+            {
+               "cpcNome": "Pedro Souza",
+               "cpcTelefone": "(31) 98765-1234",
+               "cpcEmail": "pedro.souza@email.com",
+               "cpcCargo": "Assistente Administrativo"
+            },
+            {
+               "cpcNome": "Ana Pereira",
+               "cpcTelefone": "(41) 98888-5678",
+               "cpcEmail": "ana.pereira@email.com",
+               "cpcCargo": "Coordenadora de Marketing"
+            },
+            {
+               "cpcNome": "Luiz Santos",
+               "cpcTelefone": "(51) 98765-4321",
+               "cpcEmail": "luiz.santos@email.com",
+               "cpcCargo": "Analista Financeiro"
+            },
+            {
+               "cpcNome": "Carla Rodrigues",
+               "cpcTelefone": "(12) 98765-4321",
+               "cpcEmail": "carla.rodrigues@email.com",
+               "cpcCargo": "Engenheira de Produção"
+            }
+         ]
+      }
+   ],
+   "fer-021": [
+      {
+         "id": 1,
+         "cpId": 1,
+         "cpRazaoSoc": "Keyane Alves",
+         "cp_staus": 0,
+         "cp_situacao": 1,
+         "sociais": [
+            {
+               "tipo_rede": 1,
+               "endereco_rede_social": "https://www.exemplo.com/perfil1"
+            },
+            {
+               "tipo_rede": 2,
+               "endereco_rede_social": "https://www.exemplo.com/perfil2"
+            },
+            {
+               "tipo_rede": 3,
+               "endereco_rede_social": "https://www.exemplo.com/perfil3"
+            },
+            {
+               "tipo_rede": 1,
+               "endereco_rede_social": "https://www.exemplo.com/perfil4"
+            },
+            {
+               "tipo_rede": 2,
+               "endereco_rede_social": "https://www.exemplo.com/perfil5"
+            }
+         ]
+      },
+      {
+         "cpId": 2,
+         "cpRazaoSoc": "pessoa 02 lobo",
+         "cp_staus": 0,
+         "cp_situacao": 1,
+         "sociais": [
+            {
+               "tipo_rede": 1,
+               "endereco_rede_social": "https://www.exemplo.com/perfil1"
+            },
+            {
+               "tipo_rede": 2,
+               "endereco_rede_social": "https://www.exemplo.com/perfil2"
+            },
+            {
+               "tipo_rede": 3,
+               "endereco_rede_social": "https://www.exemplo.com/perfil3"
+            },
+            {
+               "tipo_rede": 1,
+               "endereco_rede_social": "https://www.exemplo.com/perfil4"
+            },
+            {
+               "tipo_rede": 2,
+               "endereco_rede_social": "https://www.exemplo.com/perfil5"
+            }
+         ]
+      }
+   ],
+   "fer-022": [
+      {
+         "cpId": 1,
+         "id": 1,
+         "cpRazaoSoc": "Keyane Alves",
+         "cp_staus": 0,
+         "cp_situacao": 1,
+         "codigo_classificacao": "CLSF001",
+         "classificacao": "Alimentos",
+         "codigo_categoria": "CTGR001",
+         "categoria": "Produtos Perecíveis",
+         "codigo_sub_categoria": "SBCTGR001",
+         "subcategoria": "Frutas",
+         "codigo_grupo": "GRP001",
+         "grupo": "Frutas Tropicais",
+         "codigo_sub_grupo": "SBGRP001",
+         "sub_grupo": "Banana",
+         "codigo_ramo_atividade": "RMOAT001",
+         "ramo_atividade": "Agricultura",
+         "codigo_rede_clientes": "RDC001",
+         "rede_clientes": "Supermercado ABC"
+      },
+      {
+         "cpId": 2,
+         "id": 2,
+         "cpRazaoSoc": "Keyane Alves",
+         "cp_staus": 0,
+         "cp_situacao": 1,
+         "codigo_classificacao": "CLSF002",
+         "classificacao": "Eletrônicos",
+         "codigo_categoria": "CTGR002",
+         "categoria": "Aparelhos Eletrônicos",
+         "codigo_sub_categoria": "SBCTGR002",
+         "subcategoria": "Smartphones",
+         "codigo_grupo": "GRP002",
+         "grupo": "Smartphones Avançados",
+         "codigo_sub_grupo": "SBGRP002",
+         "sub_grupo": "Modelo XYZ",
+         "codigo_ramo_atividade": "RMOAT002",
+         "ramo_atividade": "Tecnologia",
+         "codigo_rede_clientes": "RDC002",
+         "rede_clientes": "Loja de Eletrônicos DEF"
+      }
+   ],
+   "fer-023": [
+      {
+         "cpId": 1,
+         "id": 1,
+         "cpRazaoSoc": "Keyane Alves",
+         "cp_staus": 0,
+         "cp_situacao": 1,
+         "sociedades": [
+            {
+               "cpsNome": "João da Silva",
+               "cpsEmail": "joao.silva@example.com",
+               "cargo": "Analista de Vendas",
+               "telefone": "(11) 98765-4321",
+               "cpsAssinaConjunto": 1
+            },
+            {
+               "cpsNome": "Maria Souza",
+               "cpsEmail": "maria.souza@example.com",
+               "cargo": "Gerente de Marketing",
+               "telefone": "(21) 98765-1234",
+               "cpsAssinaConjunto": 0
+            },
+            {
+               "cpsNome": "Pedro Oliveira",
+               "cpsEmail": "pedro.oliveira@example.com",
+               "cargo": "Desenvolvedor Full Stack",
+               "telefone": "(47) 91234-5678",
+               "cpsAssinaConjunto": 0
+            },
+            {
+               "cpsNome": "Ana Santos",
+               "cpsEmail": "ana.santos@example.com",
+               "cargo": "Analista de Recursos Humanos",
+               "telefone": "(31) 99999-8888",
+               "cpsAssinaConjunto": 1
+            },
+            {
+               "cpsNome": "Luiz Ferreira",
+               "cpsEmail": "luiz.ferreira@example.com",
+               "cargo": "Coordenador Financeiro",
+               "telefone": "(19) 87654-3210",
+               "cpsAssinaConjunto": 1
+            }
+         ]
+      },
+      {
+         "id": 2,
+         "cpId": 1,
+         "cpRazaoSoc": "Keyane Alves",
+         "cp_staus": 0,
+         "cp_situacao": 1,
+         "sociedades": [
+            {
+               "cpsNome": "João da Silva",
+               "cpsEmail": "joao.silva@example.com",
+               "cargo": "Analista de Vendas",
+               "telefone": "(11) 98765-4321",
+               "cpsAssinaConjunto": 1
+            },
+            {
+               "cpsNome": "Maria Souza",
+               "cpsEmail": "maria.souza@example.com",
+               "cargo": "Gerente de Marketing",
+               "telefone": "(21) 98765-1234",
+               "cpsAssinaConjunto": 0
+            },
+            {
+               "cpsNome": "Pedro Oliveira",
+               "cpsEmail": "pedro.oliveira@example.com",
+               "cargo": "Desenvolvedor Full Stack",
+               "telefone": "(47) 91234-5678",
+               "cpsAssinaConjunto": 0
+            },
+            {
+               "cpsNome": "Ana Santos",
+               "cpsEmail": "ana.santos@example.com",
+               "cargo": "Analista de Recursos Humanos",
+               "telefone": "(31) 99999-8888",
+               "cpsAssinaConjunto": 1
+            },
+            {
+               "cpsNome": "Luiz Ferreira",
+               "cpsEmail": "luiz.ferreira@example.com",
+               "cargo": "Coordenador Financeiro",
+               "telefone": "(19) 87654-3210",
+               "cpsAssinaConjunto": 1
+            }
+         ]
+      }
+   ],
+   "fer-024": [
+      {
+         "cpId": 1,
+         "id": 1,
+         "cpRazaoSoc": "Keyane Alves",
+         "cp_staus": 0,
+         "cp_situacao": 1,
+         "residencial_cep": "12345-678",
+         "residencial_endereco": "Rua das Flores",
+         "residencial_num": "123",
+         "residencial_bairro": "Centro",
+         "residencial_condominio": "Condomínio Residencial A",
+         "residencial_complemento": "Apartamento 101",
+         "residencial_referencia": "Próximo à Praça Principal",
+         "residencial_cod_cidade": "C001",
+         "residencial_cidade": "Cidade A",
+         "residencial_uf": "UF1",
+         "residencial_pais": "País X",
+         "residencial_zona": "Zona Norte",
+         "residencial_regiao": "Região Metropolitana",
+         "residencial_quadrante": "Q1",
+         "residencial_email": "joao.silva@example.com",
+         "residencial_site": "www.exemplo.com.br",
+         "comercial_cep": "98765-432",
+         "comercial_endereco": "Avenida das Palmeiras",
+         "comercial_num": "456",
+         "comercial_bairro": "Bairro dos Coqueiros",
+         "comercial_condominio": "Condomínio Comercial B",
+         "comercial_complemento": "Sala 201",
+         "comercial_referencia": "Próximo ao Centro Empresarial",
+         "comercial_cod_cidade": "C002",
+         "comercial_cidade": "Cidade B",
+         "comercial_uf": "UF2",
+         "comercial_pais": "País Y",
+         "comercial_zona": "Zona Sul",
+         "comercial_regiao": "Região Financeira",
+         "comercial_quadrante": "Q2",
+         "comercial_email": "maria.oliveira@example.com",
+         "comercial_site": "www.empresaexemplo.com",
+         "cobranca_cep": "54321-876",
+         "cobranca_endereco": "Rua dos Comerciantes",
+         "cobranca_num": "789",
+         "cobranca_bairro": "Centro",
+         "cobranca_condominio": "Condomínio Comercial C",
+         "cobranca_complemento": "Sala 305",
+         "cobranca_referencia": "Próximo ao Banco Central",
+         "cobranca_cod_cidade": "C003",
+         "cobranca_cidade": "Cidade C",
+         "cobranca_uf": "UF3",
+         "cobranca_pais": "País Z",
+         "cobranca_zona": "Zona Oeste",
+         "cobranca_regiao": "Região Financeira",
+         "cobranca_quadrante": "Q3",
+         "cobranca_email": "pedro.santos@example.com",
+         "cobranca_site": "www.empresademo.com",
+         "entrega_cep": "13579-246",
+         "entrega_endereco": "Rua das Árvores",
+         "entrega_num": "1010",
+         "entrega_bairro": "Parque Residencial",
+         "entrega_condominio": "Condomínio Residencial B",
+         "entrega_complemento": "Bloco C",
+         "entrega_referencia": "Próximo ao Parque Municipal",
+         "entrega_cod_cidade": "C004",
+         "entrega_cidade": "Cidade D",
+         "entrega_uf": "UF4",
+         "entrega_pais": "País W",
+         "entrega_zona": "Zona Leste",
+         "entrega_regiao": "Região Residencial",
+         "entrega_quadrante": "Q4",
+         "entrega_email": "ana.oliveira@example.com",
+         "entrega_site": "www.minhaentrega.com"
+      },
+      {
+         "cpId": 2,
+         "id": 2,
+         "cpRazaoSoc": "Keyane Alves",
+         "cp_staus": 0,
+         "cp_situacao": 1,
+         "residencial_cep": "56789-012",
+         "residencial_endereco": "Avenida dos Ventos",
+         "residencial_num": "789",
+         "residencial_bairro": "Bairro dos Ventos",
+         "residencial_condominio": "Condomínio Residencial C",
+         "residencial_complemento": "Casa 3",
+         "residencial_referencia": "Próximo ao Parque dos Ventos",
+         "residencial_cod_cidade": "C005",
+         "residencial_cidade": "Cidade E",
+         "residencial_uf": "UF5",
+         "residencial_pais": "País V",
+         "residencial_zona": "Zona Norte",
+         "residencial_regiao": "Região Residencial",
+         "residencial_quadrante": "Q5",
+         "residencial_email": "ricardo.silveira@example.com",
+         "residencial_site": "www.minhacasaresidencial.com",
+         "comercial_cep": "21098-765",
+         "comercial_endereco": "Rua das Empresas",
+         "comercial_num": "1010",
+         "comercial_bairro": "Bairro Empresarial",
+         "comercial_condominio": "Condomínio Empresarial A",
+         "comercial_complemento": "Andar 15",
+         "comercial_referencia": "Próximo ao Centro Financeiro",
+         "comercial_cod_cidade": "C006",
+         "comercial_cidade": "Cidade F",
+         "comercial_uf": "UF6",
+         "comercial_pais": "País U",
+         "comercial_zona": "Zona Sul",
+         "comercial_regiao": "Região Financeira",
+         "comercial_quadrante": "Q6",
+         "comercial_email": "marcio.santana@example.com",
+         "comercial_site": "www.empresaempreendimento.com",
+         "cobranca_cep": "30456-789",
+         "cobranca_endereco": "Avenida do Comércio",
+         "cobranca_num": "543",
+         "cobranca_bairro": "Bairro Comercial",
+         "cobranca_condominio": "Condomínio Comercial D",
+         "cobranca_complemento": "Loja 01",
+         "cobranca_referencia": "Próximo ao Shopping Center",
+         "cobranca_cod_cidade": "C007",
+         "cobranca_cidade": "Cidade G",
+         "cobranca_uf": "UF7",
+         "cobranca_pais": "País T",
+         "cobranca_zona": "Zona Oeste",
+         "cobranca_regiao": "Região Financeira",
+         "cobranca_quadrante": "Q7",
+         "cobranca_email": "carlos.machado@example.com",
+         "cobranca_site": "www.empresadevendas.com",
+         "entrega_cep": "10987-654",
+         "entrega_endereco": "Rua das Florestas",
+         "entrega_num": "222",
+         "entrega_bairro": "Bairro Residencial",
+         "entrega_condominio": "Condomínio Residencial D",
+         "entrega_complemento": "Bloco B",
+         "entrega_referencia": "Próximo ao Parque dos Pássaros",
+         "entrega_cod_cidade": "C008",
+         "entrega_cidade": "Cidade H",
+         "entrega_uf": "UF8",
+         "entrega_pais": "País S",
+         "entrega_zona": "Zona Leste",
+         "entrega_regiao": "Região Residencial",
+         "entrega_quadrante": "Q8",
+         "entrega_email": "andre.oliveira@example.com",
+         "entrega_site": "www.minhaentregaexpressa.com"
+      }
+   ],
+   "fer-025": [
+      {
+         "cpId": 1,
+         "cpRazaoSoc": "Keyane Alves",
+         "cp_staus": 0,
+         "cp_situacao": 1,
+         "pessoais": [
+            {
+               "cprpNome": "Ana Silva",
+               "cprpCelular": "(11) 98765-4321",
+               "cprpTelefone": "(11) 2345-6789"
+            },
+            {
+               "cprpNome": "Carlos Souza",
+               "cprpCelular": "(21) 91234-5678",
+               "cprpTelefone": "(21) 3456-7890"
+            },
+            {
+               "cprpNome": "Lucia Oliveira",
+               "cprpCelular": "(47) 99999-8888",
+               "cprpTelefone": "(47) 9876-5432"
+            },
+            {
+               "cprpNome": "Pedro Santos",
+               "cprpCelular": "(31) 8765-4321",
+               "cprpTelefone": "(31) 6543-2109"
+            },
+            {
+               "cprpNome": "Mariana Ferreira",
+               "cprpCelular": "(19) 91234-5678",
+               "cprpTelefone": "(19) 2345-6789"
+            }
+         ],
+         "bancarias": [
+            {
+               "prbIdPessoa": "12345",
+               "prbAgencia": "001",
+               "prbConta": "123456-7",
+               "prbGerente": "Fulano de Tal",
+               "prbTelefone": "(11) 98765-4321"
+            },
+            {
+               "prbIdPessoa": "54321",
+               "prbAgencia": "002",
+               "prbConta": "987654-3",
+               "prbGerente": "Ciclano da Silva",
+               "prbTelefone": "(21) 91234-5678"
+            },
+            {
+               "prbIdPessoa": "98765",
+               "prbAgencia": "003",
+               "prbConta": "543210-9",
+               "prbGerente": "Beltrano Oliveira",
+               "prbTelefone": "(47) 99999-8888"
+            },
+            {
+               "prbIdPessoa": "67890",
+               "prbAgencia": "004",
+               "prbConta": "678901-2",
+               "prbGerente": "Amanda Santos",
+               "prbTelefone": "(31) 8765-4321"
+            },
+            {
+               "prbIdPessoa": "23456",
+               "prbAgencia": "005",
+               "prbConta": "345678-0",
+               "prbGerente": "Lucas Ferreira",
+               "prbTelefone": "(19) 91234-5678"
+            }
+         ],
+         "comerciais": [
+            {
+               "cprcNome": "Empresa A",
+               "cprcContato": "João da Silva",
+               "cprcTelefone": "(11) 98765-4321"
+            },
+            {
+               "cprcNome": "Empresa B",
+               "cprcContato": "Maria Souza",
+               "cprcTelefone": "(21) 91234-5678"
+            },
+            {
+               "cprcNome": "Empresa C",
+               "cprcContato": "Pedro Oliveira",
+               "cprcTelefone": "(47) 99999-8888"
+            },
+            {
+               "cprcNome": "Empresa D",
+               "cprcContato": "Ana Santos",
+               "cprcTelefone": "(31) 8765-4321"
+            },
+            {
+               "cprcNome": "Empresa E",
+               "cprcContato": "Luiz Ferreira",
+               "cprcTelefone": "(19) 91234-5678"
+            }
+         ]
+      },
+      {
+         "cpId": 2,
+         "cpRazaoSoc": "pessoa 02 lobo",
+         "cp_staus": 0,
+         "cp_situacao": 1,
+         "pessoais": [
+            {
+               "cprpNome": "Ana Silva",
+               "cprpCelular": "(11) 98765-4321",
+               "cprpTelefone": "(11) 2345-6789"
+            },
+            {
+               "cprpNome": "Carlos Souza",
+               "cprpCelular": "(21) 91234-5678",
+               "cprpTelefone": "(21) 3456-7890"
+            },
+            {
+               "cprpNome": "Lucia Oliveira",
+               "cprpCelular": "(47) 99999-8888",
+               "cprpTelefone": "(47) 9876-5432"
+            },
+            {
+               "cprpNome": "Pedro Santos",
+               "cprpCelular": "(31) 8765-4321",
+               "cprpTelefone": "(31) 6543-2109"
+            },
+            {
+               "cprpNome": "Mariana Ferreira",
+               "cprpCelular": "(19) 91234-5678",
+               "cprpTelefone": "(19) 2345-6789"
+            }
+         ],
+         "bancarias": [
+            {
+               "prbIdPessoa": "12345",
+               "prbAgencia": "001",
+               "prbConta": "123456-7",
+               "prbGerente": "Fulano de Tal",
+               "prbTelefone": "(11) 98765-4321"
+            },
+            {
+               "prbIdPessoa": "54321",
+               "prbAgencia": "002",
+               "prbConta": "987654-3",
+               "prbGerente": "Ciclano da Silva",
+               "prbTelefone": "(21) 91234-5678"
+            },
+            {
+               "prbIdPessoa": "98765",
+               "prbAgencia": "003",
+               "prbConta": "543210-9",
+               "prbGerente": "Beltrano Oliveira",
+               "prbTelefone": "(47) 99999-8888"
+            },
+            {
+               "prbIdPessoa": "67890",
+               "prbAgencia": "004",
+               "prbConta": "678901-2",
+               "prbGerente": "Amanda Santos",
+               "prbTelefone": "(31) 8765-4321"
+            },
+            {
+               "prbIdPessoa": "23456",
+               "prbAgencia": "005",
+               "prbConta": "345678-0",
+               "prbGerente": "Lucas Ferreira",
+               "prbTelefone": "(19) 91234-5678"
+            }
+         ],
+         "comerciais": [
+            {
+               "cprcNome": "Empresa A",
+               "cprcContato": "João da Silva",
+               "cprcTelefone": "(11) 98765-4321"
+            },
+            {
+               "cprcNome": "Empresa B",
+               "cprcContato": "Maria Souza",
+               "cprcTelefone": "(21) 91234-5678"
+            },
+            {
+               "cprcNome": "Empresa C",
+               "cprcContato": "Pedro Oliveira",
+               "cprcTelefone": "(47) 99999-8888"
+            },
+            {
+               "cprcNome": "Empresa D",
+               "cprcContato": "Ana Santos",
+               "cprcTelefone": "(31) 8765-4321"
+            },
+            {
+               "cprcNome": "Empresa E",
+               "cprcContato": "Luiz Ferreira",
+               "cprcTelefone": "(19) 91234-5678"
+            }
+         ]
+      }
+   ],
+   "fer-026": [
+      {
+         "cpId": 1,
+         "id": 1,
+         "cpRazaoSoc": "Keyane Alves",
+         "cp_staus": 0,
+         "cp_situacao": 1,
+         "transportadora": 9876,
+         "nome_transportadora": 3,
+         "tipo_frete": 4,
+         "codigo_regime_tributario": 2,
+         "consumidor_final": 1,
+         "isento": 1,
+         "aliquota_especial": 2,
+         "desc_especial": 10,
+         "limite_credito": 100000,
+         "bloquear_vendas_prazo": 2,
+         "bloquear_convenios": 1,
+         "cod_convenio": 56789,
+         "convenio": "Convenio ABC",
+         "cod_politica_vendas": 54321,
+         "politica_vendas": "Politica de Vendas 123",
+         "cod_departamento": 112233,
+         "departamento": "Departamento Financeiro",
+         "cod_setor": 445566,
+         "setor": "Setor de Vendas",
+         "cod_plano_contas": 778899,
+         "plano_contas": "Plano de Contas XYZ",
+         "cod_centro_custo": 990011,
+         "centro_custo": "Centro de Custos 789",
+         "cod_banco": 223344,
+         "banco": "Banco QRS"
+      },
+      {
+         "cpId": 2,
+         "id": 2,
+         "cpRazaoSoc": "Keyane Alves",
+         "cp_staus": 0,
+         "cp_situacao": 1,
+         "transportadora": 9876,
+         "nome_transportadora": 1,
+         "tipo_frete": 4,
+         "codigo_regime_tributario": 2,
+         "consumidor_final": 1,
+         "isento": 1,
+         "aliquota_especial": 2,
+         "desc_especial": 10,
+         "limite_credito": 100000,
+         "bloquear_vendas_prazo": 2,
+         "bloquear_convenios": 1,
+         "cod_convenio": 56789,
+         "convenio": "Convenio ABC",
+         "cod_politica_vendas": 54321,
+         "politica_vendas": "Politica de Vendas 123",
+         "cod_departamento": 112233,
+         "departamento": "Departamento Financeiro",
+         "cod_setor": 445566,
+         "setor": "Setor de Vendas",
+         "cod_plano_contas": 778899,
+         "plano_contas": "Plano de Contas XYZ",
+         "cod_centro_custo": 990011,
+         "centro_custo": "Centro de Custos 789",
+         "cod_banco": 223344,
+         "banco": "Banco QRS"
+      }
+   ],
+   "fer-027": [
+      {
+         "cpId": 1,
+         "cpRazaoSoc": "Keyane Alves",
+         "cp_staus": 0,
+         "cp_situacao": 1,
+         "licencas": [
+            {
+               "orgao_expedidor": 1,
+               "tipo_licenca": "Licença A",
+               "numero": "123456",
+               "vencimento": "2023-12-31"
+             },
+             {
+               "orgao_expedidor": 2,
+               "tipo_licenca": "Licença B",
+               "numero": "789012",
+               "vencimento": "2024-06-15"
+             },
+             {
+               "orgao_expedidor": 3,
+               "tipo_licenca": "Licença C",
+               "numero": "345678",
+               "vencimento": "2022-09-30"
+             },
+             {
+               "orgao_expedidor": 1,
+               "tipo_licenca": "Licença D",
+               "numero": "901234",
+               "vencimento": "2023-08-20"
+             },
+             {
+               "orgao_expedidor": 2,
+               "tipo_licenca": "Licença E",
+               "numero": "567890",
+               "vencimento": "2024-03-10"
+             }
+         ]
+      },
+      {
+         "cpId": 2,
+         "cpRazaoSoc": "pessoa 02 lobo",
+         "cp_staus": 0,
+         "cp_situacao": 1,
+         "licencas": [
+            {
+               "orgao_expedidor": 1,
+               "tipo_licenca": "Licença A",
+               "numero": "123456",
+               "vencimento": "2023-12-31"
+             },
+             {
+               "orgao_expedidor": 2,
+               "tipo_licenca": "Licença B",
+               "numero": "789012",
+               "vencimento": "2024-06-15"
+             },
+             {
+               "orgao_expedidor": 3,
+               "tipo_licenca": "Licença C",
+               "numero": "345678",
+               "vencimento": "2022-09-30"
+             },
+             {
+               "orgao_expedidor": 1,
+               "tipo_licenca": "Licença D",
+               "numero": "901234",
+               "vencimento": "2023-08-20"
+             },
+             {
+               "orgao_expedidor": 2,
+               "tipo_licenca": "Licença E",
+               "numero": "567890",
+               "vencimento": "2024-03-10"
+             }
+         ]
+      }
+   ]
+}

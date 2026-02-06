@@ -1,0 +1,109 @@
+:host {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 5rem;
+
+    aside {
+        display: grid;
+        grid-template-columns: repeat(5, 15rem);
+        column-gap: 2rem;
+        justify-content: center;
+
+        button {
+            margin-right: calc(var(--bs-gutter-x) * 0.5);
+            margin-left: calc(var(--bs-gutter-x) * 0.5);
+
+            font-family: "Montserrat", sans-serif;
+            padding: 1rem 1.6rem;
+            border: none;
+            border-radius: 0.8rem;
+            background-color: #fff;
+            outline: none;
+            width: 100%;
+
+            height: 4rem;
+
+            color: #52805b;
+            font-weight: 700;
+            transition: background-color 0.2s ease-in-out;
+
+            box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+
+            &:hover {
+                color: #fff;
+                background-color: #52805b;
+            }
+
+            &.active {
+                background-color: #52805b;
+                color: #fff;
+            }
+
+            &:disabled {
+                background-color: #bdbdbd;
+                color: #fff;
+                cursor: not-allowed;
+            }
+
+        }
+
+
+
+    }
+    p {
+        text-align:end;
+        font-size: 20px;
+        color: #52805b; /* Cor original */
+        margin-top: 3px;
+        margin-bottom: -4px;
+        margin-right: -4px;
+    }
+
+    .fixed p {
+        color: #fff; /* Muda a cor para branco quando o elemento tem a classe .fixed */
+    }
+
+    .fixed {
+        position: fixed;
+        left: 25rem;
+        right: 0;
+
+        top: 7.5rem;
+        z-index: 5;
+
+        background-color: #3a5a40;
+        box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+
+        padding: 1rem 0rem;
+        transition: opacity 0.3s ease;
+
+    }
+
+    &.fixed {
+        margin-bottom: 10rem;
+    }
+
+    @media (max-width: 768px) {
+
+
+        aside {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+
+            button {
+                flex: 1 0 10rem;
+            }
+
+        }
+
+        .fixed {
+            top: 16.4rem;
+            left: 0;
+            padding: 1rem 2rem;
+        }
+    }
+
+}

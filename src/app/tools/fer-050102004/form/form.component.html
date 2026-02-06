@@ -1,0 +1,41 @@
+<form [formGroup]="formContas">
+  <ge-actions050102004 (incluir)="handleInclude()">
+  </ge-actions050102004>
+  <ge-card>
+    <div class="grid-header">
+      <div>
+        <ge-select
+          label="Tipo de Conta"
+          formControlName="ctaTipoConta"
+          [options]="tpConta"
+        >
+        </ge-select>
+      </div>
+      <div formGroupName="ctaIdTipoDocCadtipodocResumido">
+        <label for="">Tipo de Docto.</label>
+        <input type="text" formControlName="tpdNome">
+      </div>
+      <div>
+        <label for="">Núm. Docto</label>
+        <input type="text" formControlName="ctaNumdoc">
+      </div>
+      <div>
+        <label for="">Dt. Docto</label>
+        <input type="text" formControlName="ctaDtConc">
+      </div>
+      <div>
+        <label for="">Vlr. Docto</label>
+        <input type="text" formControlName="ctaValor">
+      </div>
+      <div>
+        <label for="">Parc. In.</label>
+        <input type="text" formControlName="ctaNumParc">
+      </div>
+      <div>
+        <label for="">Parc. Fi.</label>
+        <input type="text" formControlName="ctaQtdParc">
+      </div>
+    </div>
+  </ge-card>
+  </form>
+<ge-table-050102004 [id]="formContas.get('ctaId')?.value"></ge-table-050102004>

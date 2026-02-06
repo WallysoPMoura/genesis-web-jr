@@ -1,0 +1,37 @@
+<header>
+  <aside class="title">
+      <i [ngClass]="displayNav ? 'fa-solid fa-xmark' : 'fa-solid fa-bars'"
+          (click)="displayNav = !displayNav"></i>
+      <button routerLink="/billboard">G</button>
+
+      <span routerLink="/billboard">{{ authService.company }}</span>
+  </aside>
+
+  <aside>
+      <button (click)="scrollLeft()">
+          <i class="fa-solid fa-chevron-left"></i>
+      </button>
+      <ul #nav>
+        <li><a routerLink="/billboard">Início</a></li>
+          <li *ngFor="let environment of environments">
+              <span>{{ environment.title }}</span>
+              <aside>
+                  <span *ngFor="let tool of environment.children" [routerLink]="['/tools', tool.link]">{{
+                      tool.title
+                      }} <i class="fa-solid fa-caret-right"></i></span>
+              </aside>
+          </li>
+      </ul>
+      <button (click)="scrollRight()">
+          <i class="fa-solid fa-chevron-right"></i>
+      </button>
+  </aside>
+  <genesis-avatar-dropdown [options]="dropdownOptions"></genesis-avatar-dropdown>
+</header>
+
+<section>
+  <ge-nav (onSelect)="select($event)" [items]="items" [expanded]="displayNav"></ge-nav>
+  <main>
+      <ng-content></ng-content>
+  </main>
+</section>

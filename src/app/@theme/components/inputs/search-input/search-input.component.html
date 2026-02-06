@@ -1,0 +1,13 @@
+<section>
+    <!-- <span *ngIf="value; else placeholde_template">{{ selectedLabel }}</span> -->
+    <!-- <input type="text" [value]="selectedLabel ? selectedLabel : placeholder" [disabled]="field.disabled"> -->
+    <input #input [type]="focus ? 'number' : 'text'" (focus)="focusIn($event)" (keyup)="searchSubject.next($event.target)"
+        (focusout)="focusout($event)" [value]="selectedLabel" [placeholder]="placeholder" [disabled]="isDisabled">
+    <small *ngIf="error" class="text-danger">Registro não encontrado!</small>
+</section>
+
+<i class="fa-solid fa-magnifying-glass" (click)="onClick()"></i>
+
+<ng-template #placeholde_template>
+    <span class="muted">{{ placeholder }}</span>
+</ng-template>

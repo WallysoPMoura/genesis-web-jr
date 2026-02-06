@@ -1,0 +1,37 @@
+$gap: 1.25rem;
+$margin-default: 1.25rem;
+
+@function col($n, $total: 12) {
+  @return calc(
+    ((100% - (#{$total - 1} * #{$gap})) / #{$total} * #{$n})
+    + (#{$n - 1} * #{$gap})
+  );
+}
+
+@for $i from 1 through 12 {
+  .col-#{$i} {
+    width: col($i);
+  }
+}
+
+[class^="grid-"] {
+  display: grid;
+  gap: $gap;
+  margin-bottom: $margin-default;
+}
+
+@media only screen and (max-width: 431px) {
+  [class^="grid-"],
+  .grid-header {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    gap: $gap !important;
+  }
+
+  @for $i from 1 through 12 {
+    .col-#{$i} {
+      width: 100% !important;
+    }
+  }
+}

@@ -1,0 +1,92 @@
+@use '@angular/material' as mat;
+@include mat.core();
+
+$theme-primary: mat.define-palette(mat.$indigo-palette);
+$theme-accent: mat.define-palette(mat.$pink-palette, A200, A100, A400);
+
+$theme-warn: mat.define-palette(mat.$red-palette);
+
+$theme: mat.define-light-theme((
+  color: (
+    primary: $theme-primary,
+    accent: $theme-accent,
+    warn: $theme-warn,
+  )
+));
+
+@include mat.all-component-themes($theme);
+
+
+
+
+:root {
+    --input_padding: 1rem 1.6rem;
+    --input_border_radius: .8rem;
+    --input_font_size: 1.4rem;
+    --input_disabled_background_color: #f2f2f2;
+    --input_disabled_placeholder_color: #999999;
+    --background-primary-color: #3A5A40;
+}
+
+input,
+textarea {
+    position: relative;
+
+    width: 100%;
+
+    background-color: #fff;
+
+    padding: var(--input_padding);
+
+    border: .1rem solid #BDBDBD;
+    border-radius: var(--input_border_radius);
+
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    font-size: var(--input_font_size);
+    outline: none;
+
+    &::placeholder {
+        font-weight: 400;
+    }
+
+    &:disabled {
+        background-color: var(--input_disabled_background_color);
+
+        &::placeholder {
+            color: var(--input_disabled_placeholder_color);
+        }
+    }
+}
+
+.muted {
+    color: var(--input_disabled_placeholder_color);
+    font-weight: 400;
+}
+
+@keyframes slideDown {
+    0% {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+//create the opposite of the above animation
+
+
+@keyframes slideUp {
+    0% {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

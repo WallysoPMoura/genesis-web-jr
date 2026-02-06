@@ -1,0 +1,15 @@
+:host {
+    position: relative;
+}
+
+
+.previwer {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 10rem;
+    height: 10rem;
+    
+    z-index: 999;
+}

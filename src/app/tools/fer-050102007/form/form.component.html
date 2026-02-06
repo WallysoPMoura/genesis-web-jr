@@ -1,0 +1,48 @@
+<form [formGroup]="formContas">
+  <ge-actions050102007 (salvar)="handleSave()" (incluir)="handleInclude()" (editar)="handleEdit()"
+    (cancelar)="handleCancel()">
+  </ge-actions050102007>
+  <ge-card>
+    <div class="grid-header">
+      <div>
+        <ge-select
+          label="Tipo de Conta"
+          formControlName="ctaTipoConta"
+          [options]="tpConta"
+        >
+        </ge-select>
+      </div>
+      <div formGroupName="ctaIdTipoDocCadtipodocResumido">
+        <label for="">Tipo de Docto.</label>
+        <input type="text" formControlName="tpdNome">
+      </div>
+      <div>
+        <label for="">Núm. Docto</label>
+        <input type="text" formControlName="ctaNumdoc">
+      </div>
+      <div>
+        <label for="">Dt. Docto</label>
+        <input type="text" formControlName="ctaDtConc">
+      </div>
+      <div>
+        <label for="">Vlr. Docto</label>
+        <input type="text" formControlName="ctaValor">
+      </div>
+      <div>
+        <label for="">Parc. In.</label>
+        <input type="text" formControlName="ctaNumParc">
+      </div>
+      <div>
+        <label for="">Parc. Fi.</label>
+        <input type="text" formControlName="ctaQtdParc">
+      </div>
+    </div>
+  </ge-card>
+  </form>
+  <form [formGroup]="formObs">
+    <ge-card title="OBSERVAÇÕES GERAIS PARA PRODUTOS E SERVIÇOS">
+      <div class="obs">
+        <textarea type="textarea" placeholder="Observação" rows="10" formControlName="ctaObs"></textarea>
+      </div>
+    </ge-card>
+</form>

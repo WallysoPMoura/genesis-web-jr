@@ -1,0 +1,32 @@
+export interface API_Fer020102001 {
+    cpId: number;
+    cp_tipo_pessoa: string;
+    cp_status: string;
+    cp_situacao: string;
+    cp_razao_soc: null;
+    cp_fantasia: null;
+    cp_contato: string;
+    cp_telefone: string;
+    cp_vendedor: string;
+    cp_cnpj_ou_cpf: string;
+    cp_insc_est: null;
+    cp_insc_mun: null;
+    cp_crt: null;
+    cp_cnae_ou_principal: string;
+    cp_cep: string;
+    cp_endereco: string;
+    cp_numero: string;
+    cp_bairro: string;
+    cp_condominio: null;
+    cp_complemento: string;
+    cp_referencia: string;
+    cp_cod_cidade: string;
+    cp_cidade: string;
+    cp_uf: string;
+    cp_pais: string;
+    cp_zona: string;
+    cp_regiao: string;
+    cp_quadrante: string;
+    cp_email: string;
+    cp_site: string;
+}

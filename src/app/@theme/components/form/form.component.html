@@ -1,0 +1,33 @@
+<form [formGroup]="ferramenta.form">
+
+
+    <ng-container *ngFor="let card of ferramenta.cards">
+
+        <!-- INPUTS -->
+        <ng-container *ngIf="card.rows">
+            <ge-card [title]="card.title">
+                <ng-container *ngFor="let row of card.rows">
+                    <ng-container *ngFor="let field of row">
+                        <ge-input *ngIf="field.type != 'hidden'" [field]="field" [event]="event" [ferramenta]="ferramenta"
+                            [form]="ferramenta.form" [class]="class(field)" [disabled]="disabled(card)"></ge-input>
+                    </ng-container>
+                    <div class="breaker"></div>
+                </ng-container>
+            </ge-card>
+        </ng-container>
+
+        <!-- TABELA -->
+        <ng-container *ngIf="card.tables">
+            <ng-container *ngFor="let table of card.tables">
+                <ge-table [table]="table" [title]="tableTitle(card)" (onEvent)="onTableEvent(table, $event)"></ge-table>
+            </ng-container>
+        </ng-container>
+    </ng-container>
+
+    <!--
+    <ge-card justify="end">
+        <button type="submit" ge-button (click)="onSubmit()" class="sz-2" [disabled]="false">Salvar</button>
+    </ge-card>
+    -->
+
+</form>

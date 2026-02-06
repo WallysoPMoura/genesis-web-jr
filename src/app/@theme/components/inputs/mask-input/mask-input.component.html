@@ -1,0 +1,3 @@
+<form [formGroup]="form" *ngIf="field.type == 'mask'">
+    <input type="text" [formControlName]="field.control" [mask]="field.mask" [placeholder]="placeholder">
+</form>

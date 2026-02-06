@@ -1,0 +1,22 @@
+<div>
+  <label *ngIf="label" class="modal-label">
+    {{ label }}
+    <span *ngIf="required" class="required-asterisk">*</span>
+  </label>
+  <div class="search-input-container">
+    <input
+      type="text"
+      [placeholder]="placeholder"
+      [disabled]="disabled"
+      [(ngModel)]="value"
+      [readOnly]="readonly"
+      (focus)="onTouched()"
+      (input)="onChange(value)"
+    />
+    <i
+      class="fa-solid fa-magnifying-glass"
+      (click)="onSearchClick()"
+      [class.disabled]="disabled">
+    </i>
+  </div>
+</div>

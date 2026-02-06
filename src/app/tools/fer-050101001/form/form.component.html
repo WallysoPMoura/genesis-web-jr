@@ -1,0 +1,92 @@
+<ge-table-050101001 (onEvent)="formPopulate($event)"></ge-table-050101001>
+<form [formGroup]="formConta">
+  <ge-card>
+    <div class="grid-5" formGroupName="ctaIdPessoa">
+      <div>
+        <label for="">Cód. Pessoa</label>
+        <input type="text" placeholder="Cód. Pessoa" formControlName="cpId">
+      </div>
+      <div>
+        <label for="">Pessoa</label>
+        <input type="text" placeholder="Pessoa" formControlName="cpRazaoSoc">
+      </div>
+    </div>
+    <div class="grid-6">
+      <div>
+        <ge-select label="Tipo Docto." placeholder="Tipo Docto." formControlName="ctaTipoConta" [options]="tpConta">
+        </ge-select>
+
+      </div>
+      <div>
+        <label for="">Núm. Docto.</label>
+        <input type="text" placeholder="Núm. Docto." formControlName="ctaNumdoc">
+      </div>
+      <div>
+      </div>
+      <div>
+        <label for="">Núm. Pedido</label>
+        <input type="text" placeholder="Núm. Pedido" formControlName="ctaIdPed">
+      </div>
+    </div>
+    <div class="grid-6">
+      <div>
+        <label for="">Dt Emissao</label>
+        <input type="text" placeholder="Dt Emissao" formControlName="ctaDtEmissao">
+      </div>
+      <div>
+        <label for="">Dt. Vencto.</label>
+        <input type="text" placeholder="Dt. Vencto." formControlName="ctaDtVcto">
+      </div>
+      <div>
+      </div>
+      <div formGroupName="ctaIdDptoCaddptoContasResumido">
+        <label for="">Departamento</label>
+        <input type="text" placeholder="Departamento" formControlName="dcNome">
+      </div>
+    </div>
+    <div class="grid-6">
+      <div>
+        <label>Dt Recebimento</label>
+        <input type="text" placeholder="Dt Recebimento" formControlName="ctaDtPag"
+          [value]="formConta.get('ctaTipoConta')?.value === 0 ? formConta.get('ctaDtPag')?.value : ''">
+      </div>
+      <div>
+        <label>Dt Pagamento</label>
+        <input type="text" placeholder="Dt Pagamento" formControlName="ctaDtPag"
+          [value]="formConta.get('ctaTipoConta')?.value === 1 ? formConta.get('ctaDtPag')?.value : ''">
+      </div>
+
+      <div>
+      </div>
+      <div formGroupName="ctaIdCcuCadccuContasResumido">
+        <label for="">Centro de Custo</label>
+        <input type="text" placeholder="Centro de Custo" formControlName="ccNome">
+      </div>
+    </div>
+    <div class="grid-6">
+      <div>
+        <label for="">Dt Baixa</label>
+        <input type="text" placeholder="Dt Baixa" formControlName="ctaDtBx">
+      </div>
+      <div>
+        <label for="">Dt. Conciliação</label>
+        <input type="text" placeholder="Dt. Conciliação" formControlName="ctaDtConc">
+      </div>
+      <div>
+      </div>
+      <div formGroupName="ctaIdPlanoCtaResCadplanoCtaResResumido">
+        <label for="">Plano de Contas Resumido</label>
+        <input type="text" placeholder="Plano de Contas Resumido" formControlName="cprNome">
+      </div>
+    </div>
+    <div class="grid-7" formGroupName="ctaIdPlanoCtaCadplanoContasResumido">
+      <div>
+        <label for="">Plano de Contas Fiscal</label>
+        <input type="text" placeholder="Plano de Contas Fiscal" formControlName="cpcNome">
+      </div>
+    </div>
+    <div class="grid-8">
+      <button ge-button style="background-color: red;" (click)="open()">Abrir</button>
+    </div>
+  </ge-card>
+</form>

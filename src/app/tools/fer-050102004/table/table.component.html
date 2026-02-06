@@ -1,0 +1,63 @@
+<ge-card title="COMISSÕES - CONTAS A PAGAR / RECEBER">
+  <div class="table-contents">
+    <table>
+      <thead>
+        <tr>
+          <th>Vendedor / Assessor</th>
+          <th>Dt. Vencto</th>
+          <th>Dt. Pagto</th>
+          <th>Valor</th>
+          <th class="actions"></th>
+        </tr>
+      </thead>
+      <tbody>
+        <ng-container *ngFor="let row of data">
+          <tr *ngFor="let comissao of row.cadcontasComissoes" class="can-click">
+            <td>{{ comissao.cadpessoasRazaoSocEntities.cpRazaoSoc }}</td>
+            <td>{{ comissao.cccDtVcto | date: 'yyyy-MM-dd' }}</td>
+            <td>{{ comissao.cccDtPgto | date: 'yyyy-MM-dd' }}</td>
+            <td>{{ comissao.cccValor | number:'1.2-2' }}</td>
+            <td class="actions">
+              <aside>
+                <button (click)="onEvent.emit({type: 'view', origin: 'table', data: comissao})">
+                  <i class="fa-solid fa-angles-right"></i>
+                </button>
+              </aside>
+            </td>
+          </tr>
+        </ng-container>
+      </tbody>
+    </table>
+  </div>
+
+  <ng-template #loader>
+    <div class="la-line-scale la-2x">
+      <div></div><div></div><div></div><div></div><div></div>
+    </div>
+  </ng-template>
+
+  <div *ngIf="loading">
+    <ng-container *ngTemplateOutlet="loader"></ng-container>
+  </div>
+
+  <section *ngIf="pagination" class="controllers">
+    <span>{{ pagination.numberOfElements }} de {{ pagination.totalElements }}</span>
+    <aside>
+      <span>
+        Conteúdo por página
+        <select (change)="changeNumberPerPage($event)">
+          <option *ngFor="let value of [10, 20, 30, 40, 50]" [value]="value" [selected]="value == pageSize">
+            {{ value }}
+          </option>
+        </select>
+      </span>
+      <button (click)="previous()" [disabled]="currentPage == 0">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+      <span>{{ currentPage + 1 }} / {{ pagination.totalPages }}</span>
+      <button (click)="next()" [disabled]="currentPage + 1 >= pagination.totalPages">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+    </aside>
+  </section>
+</ge-card>

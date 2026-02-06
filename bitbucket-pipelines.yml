@@ -1,0 +1,40 @@
+#!/bin/bash
+
+# Carrega as variáveis do arquivo .env
+set -o allexport
+source .env
+set +o allexport
+
+image: node:latest
+
+pipelines:
+  branches:
+    master:
+      - step:
+          name: 'Build app'
+          caches:
+            - node
+          script:
+            - npm install
+            - node ./node_modules/@angular/cli/bin/ng build
+          artifacts:
+            - dist/**
+      - step:
+          name: 'Create zip'
+          script:
+            - cd dist
+            - echo '<?php include_once("index.html"); ?>' > index.php
+            - echo '{}' > composer.json
+            - cd ..
+            - tar czvf application.tgz dist
+          artifacts:
+            - application.tgz
+      - step:
+          name: 'Deploy to Heroku in production'
+          deployment: staging
+          script:
+            - pipe: atlassian/heroku-deploy:2.4.0
+              variables:
+                HEROKU_API_KEY: $HEROKU_API_KEY
+                HEROKU_APP_NAME: $HEROKU_APP_NAME
+                ZIP_FILE: "application.tgz"

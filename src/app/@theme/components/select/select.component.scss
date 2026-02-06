@@ -1,0 +1,126 @@
+
+section {
+
+    $default_padding: .8rem 1.6rem;
+    $default_border_radius: .8rem;
+
+    position: relative;
+    //padding-bottom: 2.6rem;
+
+    width: 100%;
+    height: 4.2rem;
+    font-weight: 500;
+
+
+    background-color: #fff;
+
+    border: .1rem solid #BDBDBD;
+    border-radius: $default_border_radius;
+
+
+    font-family: 'Montserrat', sans-serif;
+
+    cursor: pointer;
+
+    &.disabled {
+      cursor: not-allowed;
+      opacity: 1; /* Mantém o valor visível */
+      pointer-events: none;
+      border: 1px solid #BDBDBD;
+      background-color: #F2F2F2;
+
+      aside span {
+        display: inline;
+        color: #828282;
+        opacity: 0.7;
+      }
+      ol {
+        display: none;
+      }
+    }
+
+    aside {
+
+        padding: $default_padding;
+
+        overflow: hidden;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+        width: 87%;
+
+        color: #828282;
+
+        // [class.no-selected]="!selected" [class.label]="selected";
+
+        span {
+            &.selected {
+                color: #000;
+            }
+        }
+
+
+    }
+
+    i {
+        position: absolute;
+
+        right: 1rem;
+        top: 1rem;
+
+        font-size: 1.7rem;
+        color: #8A8A8A;
+
+        transition: 0.3s;
+
+    }&.expanded {
+      transform: rotate(180deg);
+  }
+
+
+
+    ol {
+        width: 100%;
+        position: absolute;
+
+        z-index: 5;
+
+        background-color: #fff;
+
+        top: 4.5rem;
+
+        padding: .8rem 0;
+
+        padding-left: 0;
+        border-radius: $default_border_radius;
+
+        box-shadow: 0px 10px 10px rgba(0, 0, 0, 0.1);
+
+        display: none;
+
+        li {
+            padding: $default_padding;
+            width: 100%;
+
+            z-index: 5;
+
+            font-weight: 500;
+
+            &:hover {
+                background: rgba(0, 0, 0, 0.05);
+            }
+
+        }
+    }
+
+    &.active {
+
+        ol {
+            display: initial;
+        }
+
+        i {
+            transform: rotate(180deg);
+        }
+    }
+
+}

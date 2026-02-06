@@ -1,0 +1,53 @@
+$nav-width: 25rem;
+$background-primary-color: var(--background-primary-color);
+$header-heigth: 75px;
+
+nav {
+    z-index: 1;
+
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+    font-size: 1.4rem;
+
+    position: fixed;
+    overflow-y: scroll;
+    overflow-x: hidden;
+
+    left: -$nav-width;
+
+    &.expanded {
+        left: 0;
+    }
+
+    &::-webkit-scrollbar {
+        display: none;
+    }
+
+    color: #fff;
+    background-color: $background-primary-color;
+
+    height: calc(100% - #{$header-heigth});
+    width: $nav-width;
+
+    ol {
+        padding: 1rem 0 0 0;
+        margin: 0;
+
+        ol {
+            li {
+                padding: 1.3rem 1rem 1.3rem 3.5rem;
+            }
+        }
+
+    }
+
+}
+
+@media (max-width: 426px) {
+    nav {
+        position: fixed;
+        transition: 0.5s;
+
+        overflow-x: hidden;
+    }
+}

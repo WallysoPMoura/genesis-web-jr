@@ -1,0 +1,75 @@
+<section>
+  <aside class="hero">
+    <span>{{ field.label }}</span>
+    <button (click)="close()"><i class="fa-solid fa-xmark"></i></button>
+  </aside>
+
+  <form #form="ngForm">
+  <aside class="table-contents">
+      <ge-card class="card">
+        <aside class="search">
+          <div style="padding-bottom: 2.3rem;">
+            <ge-select
+              label="Tipo"
+              [options]="search"
+              [(ngModel)]="nomeDoCampo"
+              (ngModelChange)="fieldChange()"
+              name="nomeCampo">
+            </ge-select>
+          </div>
+          <input
+            class="input"
+            type="text"
+            [(ngModel)]="value"
+            (ngModelChange)="fieldChange()"
+            [disabled]="disabled"
+            name="value">
+        </aside>
+
+        <div >
+          <table>
+            <thead>
+              <tr>
+                <th *ngFor="let item of columns">{{ item.title }}</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr *ngFor="let row of data">
+                <td
+                  *ngFor="let item of columns"
+                  (click)="click($event, row)">
+                  {{ row[item.identifier] }}
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+          <div *ngIf="pagination" class="controllers">
+            <span>{{ pagination.numberOfElements }} de {{ pagination.totalElements }}</span>
+            <aside>
+              <span>
+                Conteúdo por página
+                <select (change)="changeNumberPerPage($event)">
+                  <option *ngFor="let value of [5, 10, 15, 20, 25]" [value]="value" [selected]="value == pageSize">
+                    {{ value }}
+                  </option>
+                </select>
+              </span>
+
+              <button (click)="previous()" [disabled]="currentPage == 0">
+                <i class="fa-solid fa-chevron-left"></i>
+              </button>
+
+              <span>{{ currentPage + 1 }} / {{ pagination.totalPages }}</span>
+
+
+              <button (click)="next()" [disabled]="currentPage + 1 >= pagination.totalPages">
+                <i class="fa-solid fa-chevron-right"></i>
+              </button>
+            </aside>
+          </div>
+      </ge-card>
+  </aside>
+  </form>
+</section>

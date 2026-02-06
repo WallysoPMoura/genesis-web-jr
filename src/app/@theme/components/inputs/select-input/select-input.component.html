@@ -1,0 +1,18 @@
+<form [formGroup]="form" *ngIf="field.type == 'select' && (field.items(store) | async) as data">
+    <section (click)="expand()" [class.disabled]="form.get(field.control)?.disabled">
+        <aside>
+            <span *ngIf="value; else placeholder_template">{{ value(data) }}</span>
+            <ng-template #placeholder_template>
+                <span class="muted">{{ placeholder }}</span>
+            </ng-template>
+        </aside>
+
+        <aside>
+            <i class="fa-solid fa-chevron-down" [class.expanded]="expanded"></i>
+        </aside>
+    </section>
+
+    <ol [class.expanded]="expanded">
+        <li *ngFor="let option of data" (click)="select(option)">{{ option.label }}</li>
+    </ol>
+</form>

@@ -1,0 +1,14 @@
+genesis-layout {
+    position: relative;
+
+    img {
+        position: absolute;
+
+        left: 50%;
+        top: 50%;
+
+        height: 40rem;
+
+        transform: translate(-50%, -50%);
+    }
+}

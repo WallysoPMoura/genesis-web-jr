@@ -1,0 +1,10 @@
+<ge-card [route]="path"></ge-card>
+<section (clickOutside)="expanded = false">
+    <button (click)="expanded = !expanded"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+    <ol #dropdown [class.active]="expanded">
+        <li (click)="showVideo()">Video</li>
+        <li>Imprimir</li>
+        <li>Parâmetros</li>
+        <li>Permissões</li>
+    </ol>
+</section>

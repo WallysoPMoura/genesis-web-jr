@@ -1,0 +1,62 @@
+<notifier-container></notifier-container>
+
+<h3>Seja bem vindo!</h3>
+<h6>Bem vindo ao Gênesis Web</h6>
+
+<form [formGroup]="form" (ngSubmit)="submit()">
+
+    <div class="mb-3">
+        <label for="exampleInputEmail1" class="form-label">Registro</label>
+        <div class="input-group mb-3">
+
+            <span class="input-group-text" id="basic-addon1" [class.disabled]="form.disabled">
+                <i class="bi bi-person-fill"></i>
+            </span>
+
+            <input type="text" class="form-control" placeholder="Informe o Registro" aria-label="Informe o Registro"
+                aria-describedby="basic-addon1" formControlName="cliente">
+        </div>
+    </div>
+
+    <div class="mb-3">
+        <label for="exampleInputEmail1" class="form-label">Usuário</label>
+        <div class="input-group mb-3">
+
+            <span class="input-group-text" [class.disabled]="form.disabled">
+                <i class="bi bi-person-fill"></i>
+            </span>
+
+            <input type="text" class="form-control" placeholder="Informe o Usuário" aria-label="Informe o Usuário"
+                aria-describedby="basic-addon1" formControlName="username">
+        </div>
+    </div>
+
+    <div class="mb-3">
+        <label for="exampleInputEmail1" class="form-label">Senha</label>
+
+        <div class="input-group mb-3">
+
+            <span class="input-group-text " id="basic-addon1" [class.disabled]="form.disabled">
+                <i class="bi show-password" [ngClass]="showingPassword ? 'bi-eye-slash' : 'bi-eye'"
+                    (mouseup)="showingPassword = false" (mousedown)="showingPassword = true"></i>
+            </span>
+            
+            <input [type]="showingPassword ? 'text' : 'password'" class="form-control" placeholder="Informe a Senha"
+                aria-label="Informe a Senha" aria-describedby="basic-addon1" formControlName="password">
+        </div>
+
+    </div>
+
+    <button [disabled]="form.disabled || form.invalid">
+
+        <span *ngIf="!form.disabled; else spinner">login</span>
+
+        <ng-template #spinner>
+            <div class="spinner-border" role="status">
+                <span class="visually-hidden">Loading...</span>
+            </div>
+        </ng-template>
+
+    </button>
+
+</form>

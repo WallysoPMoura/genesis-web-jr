@@ -1,0 +1,38 @@
+<ge-card>
+  <div class="table-contents">
+    <table>
+      <thead>
+        <tr>
+          <th>Nome do Documento / Imagem</th>
+          <th>Tipo</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tr *ngFor="let row of data let i = index;">
+
+        <td>{{  row.ctadObs ? row.ctadObs  : row.ctadNome }}</td>
+              <td>
+                <img
+                  [src]="'../../../../assets/files/'+row.ctadFormato + '.png'"
+                  [title]="row.ctadFormato ? row.ctadFormato : 'Formato não definido'"
+                  style="height: 3rem;"
+                  alt="Ícone do arquivo">
+              </td>
+        <td class="actions">
+          <aside>
+            <button class="view" (click)="handleTableEvent({ type: 'view', origin: 'table', data: row })">
+              <i class="fa-solid fa-eye" title="visualizar"></i>
+            </button>
+            <button class="delete" [disabled]="icon" (click)="removeDoc(row); onEvent.emit({ type: 'delete', origin: 'table', data: row })">
+              <i class="fa-solid fa-trash-can" title="excluir"></i>
+            </button>
+          </aside>
+        </td>
+      </tr>
+    </table>
+  </div>
+</ge-card>
+
+
+
+

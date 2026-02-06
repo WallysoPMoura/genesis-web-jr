@@ -1,0 +1,11 @@
+@import 'grid-utils';
+
+ge-card {
+  .grid-header {
+    display: grid;
+    grid-template-columns: repeat(5, col(2)) repeat(2, col(1));
+    margin-bottom: $margin-default;
+    gap: $gap;
+  }
+
+}

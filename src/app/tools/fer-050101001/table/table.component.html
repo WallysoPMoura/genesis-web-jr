@@ -1,0 +1,129 @@
+<ge-card>
+  <form [formGroup]="form">
+    <div class="grid-1">
+      <div>
+        <ge-select label="Tipo Docto" [options]="tpConta" placeholder="Tipo Docto" formControlName="ctaTipoConta">
+        </ge-select>
+      </div>
+      <div>
+        <ge-select label="Consultar por:" placeholder="Consultar por:" [options]="search" formControlName="consulta">
+        </ge-select>
+      </div>
+      <input type="text" placeholder="Pesquisa" formControlName="consultaInput">
+    </div>
+    <div class="grid-2">
+      <div>
+        <ge-select label="Tipo Dt" placeholder="Tipo Dt" [options]="tpDt" formControlName="tpDt">
+        </ge-select>
+      </div>
+      <div>
+        <ge-select label="Situação" placeholder="Situação" [options]="tpSt" formControlName="tpSt">
+        </ge-select>
+      </div>
+      <div>
+        <label for="">DT Inicial</label>
+        <input type="date" placeholder="Período" formControlName="dtInicial">
+      </div>
+      <div>
+        <label for="">DT Final</label>
+        <input type="date" placeholder="Período" formControlName="dtFinal">
+      </div>
+    </div>
+    <div class="grid-3" formGroupName="ctaIdPessoaCadpessoasResumido">
+      <div>
+        <ge-modal label="Cód. Pessoa" placeholder="Cód. Pessoa" [readonly]="true" formControlName="cpId"
+          (onSearch)="openModal('cadpessoasGetPageResumido','Pessoa')">
+        </ge-modal>
+      </div>
+      <div>
+        <label for="">Pessoa</label>
+        <input type="text" placeholder="Pessoa" [readonly]="true" formControlName="cpRazaoSoc">
+      </div>
+    </div>
+    <div class="grid-4">
+      <button ge-button type="button" (click)="addFiltro()">Pesquisar</button>
+    </div>
+  </form>
+</ge-card>
+
+
+<ge-card>
+  <div class="table-contents">
+    <table>
+      <thead>
+        <tr>
+          <th>Núm. Título</th>
+          <th>Vlr Título</th>
+          <th>Dt Emiss</th>
+          <th>Pessoa</th>
+        </tr>
+      </thead>
+      <tbody>
+        <br>
+        <tr class="can-click" *ngFor="let row of data"   (click)="clickDuplo($event,row)"
+        [ngClass]="{
+              'canceladas' : row.ctaSituacao === 9,
+              'pagas' : row.ctaSituacao === 2,
+              'pagas-parcial': row.ctaSituacao === 1,
+              'emaberto': row.ctaSituacao === 0
+            }">
+
+          <td>{{ row.ctaNumdoc }}</td>
+          <td>{{ row.ctaValor }}</td>
+          <td>{{ row.ctaDtEmissao | date: 'dd-MM-yyyy'}}</td>
+          <td>{{ row.ctaIdPessoa.cpRazaoSoc }}</td>
+
+
+          <td class=" actions">
+            <aside>
+              <button (click)="onEvent.emit({type: 'view', origin: 'table', data: row})">
+                <i class="fa-solid fa-angles-right"></i>
+              </button>
+            </aside>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <ng-template #loader>
+    <div class="la-line-scale la-2x">
+      <div></div>
+      <div></div>
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+  </ng-template>
+
+  <div *ngIf="loading">
+    <ng-container *ngTemplateOutlet="loader"></ng-container>
+  </div>
+
+
+  <section *ngIf="pagination" class="controllers">
+    <span>{{ pagination.numberOfElements }} de {{ pagination.totalElements }}</span>
+
+    <aside>
+
+      <span>
+        Conteúdo por página
+        <select (change)="changeNumberPerPage($event)">
+          <option *ngFor="let value of [10, 20, 30, 40, 50]" [value]="value" [selected]="value == pageSize">
+            {{ value }}
+          </option>
+        </select>
+      </span>
+
+      <button (click)="previous()" [disabled]="currentPage == 0">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+
+      <span>{{ currentPage + 1 }} / {{ pagination.totalPages }}</span>
+
+
+      <button (click)="next()" [disabled]="currentPage + 1 >= pagination.totalPages">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+    </aside>
+  </section>
+</ge-card>

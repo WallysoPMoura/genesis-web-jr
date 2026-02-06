@@ -1,0 +1,45 @@
+.search-input-container {
+  position: relative;
+  width: 100%;
+}
+
+.search-input-container input {
+  width: 100%;
+  padding-right: 1.875rem;
+  padding-left: 1.25rem;
+  margin-top: 0.5rem;
+  box-sizing: border-box;
+  border-radius: 0.8rem;
+}
+
+.search-input-container i {
+  position: absolute;
+  left: 2.50rem;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+
+  &.disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+  }
+}
+//required
+.modal-label {
+  position: relative;
+  display: inline-block;
+}
+
+.search-input-container {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+  .search-input-container i {
+    left: 50%;
+    right: auto;
+    transform: translate(-50%, -50%);
+
+}
+

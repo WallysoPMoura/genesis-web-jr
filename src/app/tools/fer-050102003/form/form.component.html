@@ -1,0 +1,201 @@
+<form [formGroup]="formContas">
+  <ge-actions050102003 (salvar)="handleSave()" (incluir)="handleInclude()" (editar)="handleEdit()"
+    (cancelar)="handleCancel()">
+  </ge-actions050102003>
+  <ge-card>
+    <div class="grid-header">
+      <div>
+        <ge-select
+          label="Tipo de Conta"
+          formControlName="ctaTipoConta"
+          [options]="tpConta"
+        >
+        </ge-select>
+      </div>
+      <div formGroupName="ctaIdTipoDocCadtipodocResumido">
+        <label for="">Tipo de Docto.</label>
+        <input type="text" formControlName="tpdNome">
+      </div>
+      <div>
+        <label for="">Núm. Docto</label>
+        <input type="text" formControlName="ctaNumdoc">
+      </div>
+      <div>
+        <label for="">Dt. Docto</label>
+        <input type="text" formControlName="ctaDtConc">
+      </div>
+      <div>
+        <label for="">Vlr. Docto</label>
+        <input type="text" formControlName="ctaValor">
+      </div>
+      <div>
+        <label for="">Parc. In.</label>
+        <input type="text" formControlName="ctaNumParc">
+      </div>
+      <div>
+        <label for="">Parc. Fi.</label>
+        <input type="text" formControlName="ctaQtdParc">
+      </div>
+    </div>
+  </ge-card>
+  </form>
+  <form [formGroup]="formFin">
+  <ge-card title="FINANCEIRO - CONTAS A PAGAR / RECEBER">
+    <div class="grid-1">
+       <div>
+        <label for="">Vl. Previsto</label>
+        <input type="text" placeholder="Vl. Previsto" formControlName="ctaValor">
+      </div>
+       <div>
+        <label for="">Vl. Realizado</label>
+        <input type="text" placeholder="Vl. Realizado" formControlName="ctaVlrpago">
+      </div>
+    </div>
+    <div class="grid-1">
+      <div>
+        <label for="">Dt. Referência</label>
+        <input type="date" formControlName="ctaDtEmissao">
+      </div>
+       <div>
+        <label for="">Dt. Previsto</label>
+        <input type="date" formControlName="ctaDtVcto">
+      </div>
+       <div>
+        <label for="">Dt. Realizado</label>
+        <input type="date" formControlName="ctaDtPag">
+      </div>
+    </div>
+
+  </ge-card>
+  <ge-card title="CONCILIAÇÃO">
+    <div class="grid-2">
+      <label for="">Dt. Conciliação</label>
+      <input type="date" placeholder="Dt. Conciliação" formControlName="ctaDtConc">
+
+      <label for="">Valor do Título</label>
+      <input type="text" placeholder="Valor do Título" formControlName="ctaValor">
+
+      <label for="">Valor do Desconto</label>
+      <input type="text" placeholder="Valor do Desconto" formControlName="ctaValdesc">
+
+      <label for="">Valor do Juros</label>
+      <input type="text" placeholder="Valor do Juros" formControlName="ctaVlrJuros">
+
+       <label for="">Valor do Multa</label>
+      <input type="text" placeholder="Valor do Multa" formControlName="ctaVlrMulta">
+
+      <label for="">Total Rec. / Pago</label>
+      <input type="text" placeholder="Total Rec. / Pago" formControlName="ctaVlrpago">
+    </div>
+
+  </ge-card>
+  <ge-card title="CAIXA">
+    <div class="grid-3" formGroupName="ctaIdPessoaCadpessoasResumido">
+      <ge-modal
+        label="Cód. Pessoa"
+        placeholder="Cód. Pessoa"
+        formControlName="cpId"
+        (onSearch)="openModal('cadpessoasGetList', 'Pessoa')"
+      >
+      </ge-modal>
+      <div>
+        <label for="">Pessoa</label>
+        <input type="text" placeholder="Pessoa" formControlName="cpRazaoSoc">
+      </div>
+    </div>
+    <div class="grid-3" formGroupName="ctaIdBcoCaixaCadcaixaContasResumido">
+      <ng-container formGroupName="ccIdBancoCadbcoResumido">
+      <ge-modal
+        label="Cód. Banco"
+        placeholder="Cód. Banco"
+        formControlName="bId"
+        (onSearch)="openModal('cadcaixaContasGetList', 'Banco')"
+      >
+      </ge-modal>
+      <div>
+        <label for="">Banco</label>
+        <input type="text" placeholder="Banco" formControlName="bNome">
+      </div>
+      </ng-container>
+    </div>
+     <div class="grid-3" formGroupName="ctaIdDptoCaddptoContasResumido">
+      <ge-modal
+        label="Cód. Depto"
+        placeholder="Cód. Depto"
+        formControlName="dcId"
+        (onSearch)="openModal('caddptoContasGetList', 'Departamento')"
+      >
+      </ge-modal>
+      <div>
+        <label for="">Departamento</label>
+        <input type="text" placeholder="Departamento" formControlName="dcNome">
+      </div>
+    </div>
+    <div class="grid-4" formGroupName="ctaIdCcuCadccuContasResumido">
+      <ge-modal
+        label="Cód. C. Custos"
+        placeholder="Cód. C. Custos"
+        formControlName="ccCodigo"
+        (onSearch)="openModal('cadccuContasGetList', 'Centro de Custos')"
+
+      >
+      </ge-modal>
+      <div>
+        <label for="">Centro de Custos</label>
+        <input type="text" placeholder="Centro de Custos" formControlName="ccNome">
+      </div>
+      <div>
+        <label for="">Nat</label>
+        <input type="text" placeholder="Nat" formControlName="ccNatdc">
+      </div>
+    </div>
+    <div class="grid-3" formGroupName="ctaIdPlanoCtaResCadplanoCtaResResumido">
+      <ge-modal
+        label="Cód. PC. Res"
+        placeholder="Cód. PC. Res"
+        formControlName="cprId"
+        (onSearch)="openModal('cadplanoCtaResGetList', 'Plano de Contas')"
+      >
+      </ge-modal>
+      <div>
+        <label for="">Plano de Contas Resumido</label>
+        <input type="text" placeholder="Plano de Contas Resumido" formControlName="cprNome">
+      </div>
+    </div>
+     <div class="grid-3" formGroupName="ctaIdPlanoCtaCadplanoContasResumido">
+      <ge-modal
+        label="Deb. Créd"
+        placeholder="Deb. Créd"
+        formControlName="cpcId"
+        (onSearch)="openModal('cadplanoContasGetList', 'Plano de Contas')"
+      >
+      </ge-modal>
+      <div>
+        <label for="">Plano de Contas Fiscal</label>
+        <input type="text" placeholder="Plano de Contas Fiscal" formControlName="cpcNome">
+      </div>
+    </div>
+    <label for="">Descrição do Movimento</label>
+    <textarea rows="10" formControlName="ctaDescMov"></textarea>
+  </ge-card>
+</form>
+
+
+
+
+
+  <!--
+<ng-template #loader>
+  <div class="la-line-scale la-2x">
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+  </div>
+</ng-template>
+
+<div *ngIf="isLoading">
+  <ng-container *ngTemplateOutlet="loader"></ng-container>
+</div>
+-->

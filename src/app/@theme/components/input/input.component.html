@@ -1,0 +1,61 @@
+<!-- <label [attr.for]="uuid" *ngIf="label">{{ label }}</label>
+
+<input #input *ngIf="type != 'select';" [id]="uuid" [type]="type" [value]="value || ''"
+    [placeholder]="placeholder || ''" (blur)="onTouched()" (change)="onChange($event)" (input)="onChange($event)"
+    (click)="onClick.emit()" [readonly]="readonly" [mask]="mask">
+
+<button type="button" *ngIf="icon" (click)="onClick.emit()"><i class="eva" [class]="'eva-' + icon"></i></button> -->
+
+
+<ng-container [ngSwitch]="type">
+
+    <ge-label [field]="field" [form]="form" [invalidoCpfCnpj]="invalidoCpfCnpj"></ge-label>
+    <ng-container *ngSwitchCase="'button'">
+        <ge-button-input [field]="field" [form]="form" [disabled]="disabled" [ferramenta]="ferramenta"></ge-button-input>
+    </ng-container>
+
+    <ng-container *ngSwitchCase="'checkbox'">
+        <ge-checkbox-input [field]="field" [form]="form"></ge-checkbox-input>
+    </ng-container>
+    <ng-container *ngSwitchCase="'date'">
+        <ge-date-input [field]="field" [form]="form"></ge-date-input>
+    </ng-container>
+
+    <ng-container *ngSwitchCase="'file'">
+        <ge-file-input [field]="field" [form]="form"></ge-file-input>
+    </ng-container>
+
+    <ng-container *ngSwitchCase="'number'">
+        <ge-number-input [field]="field" [form]="form"></ge-number-input>
+    </ng-container>
+
+    <ng-container *ngSwitchCase="'radio'">
+        <ge-radio-input [field]="field" [form]="form"></ge-radio-input>
+    </ng-container>
+
+    <ng-container *ngSwitchCase="'search'">
+        <ge-search-input [field]="field" [form]="form" [event]="event"></ge-search-input>
+    </ng-container>
+
+    <ng-container *ngSwitchCase="'select'">
+        <ge-select-input [field]="field" [form]="form"></ge-select-input>
+    </ng-container>
+
+    <ng-container *ngSwitchCase="'text'">
+        <ge-text-input [field]="field" [form]="form"></ge-text-input>
+    </ng-container>
+
+    <ng-container *ngSwitchCase="'text-area'">
+        <ge-text-area-input [field]="field" [form]="form"></ge-text-area-input>
+    </ng-container>
+
+    <ng-container *ngSwitchCase="'mask'">
+        <ge-mask-input [field]="field" [form]="form"></ge-mask-input>
+    </ng-container>
+
+    <ng-container *ngSwitchDefault>
+        <ge-text-input [field]="field" [form]="form"></ge-text-input>
+    </ng-container>
+
+</ng-container>
+

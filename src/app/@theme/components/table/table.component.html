@@ -1,0 +1,95 @@
+<section *ngIf="table.search" class="header">
+    <form [formGroup]="form">
+        <ge-select-input [field]="selectField" [form]="form"></ge-select-input>
+        <input type="text" placeholder="Pesquisa" formControlName="search">
+    </form>
+    <button *ngIf="table.action" ge-button (click)="onClickAction()">{{ table.action }}</button>
+</section>
+
+<ge-card>
+    <div class="table-contents">
+        <table *ngIf="!(table.loading(store) | async); else loader">
+            <tr>
+                <th *ngFor="let column of columns" (click)="orderByColumn(column)">
+                    {{ column.title }}
+                    <i *ngIf="columnDirection(column) != 'none' && (filteredRows ? filteredRows[0][column.identifier] !== 'ge-table-actions' : true)"
+                        class="eva"
+                        [ngClass]="columnDirection(column) == 'asc' ? 'eva-arrow-upward-outline' : 'eva-arrow-downward-outline'"></i>
+                </th>
+
+                <th *ngIf="table.actions"></th>
+            </tr>
+
+            <!-- <tr *ngFor="let row of filteredRows || table.rows">
+                <ge-table-row [table]="table" [data]="row" [onEvent]="onEvent"></ge-table-row>
+            </tr> -->
+
+            <tr *ngFor="let row of filteredRows || table.rows" [style.cursor]="table.clickRow ? 'pointer' : 'default'"
+                (click)="onClickRow(row, 'single')" (doubletap)="onClickRow(row, 'double')">
+                <td *ngFor="let column of columns">
+                    <!-- {{ rowData(column.identifier, row) }} -->
+                    <span [innerHTML]="rowData(column.identifier, row)"></span>
+                </td>
+
+                <td *ngIf="table.actions" class="actions">
+                    <aside>
+                        <!-- [disabled]="currectAction != 'editar'" -->
+                        <button *ngIf="table.actions?.includes('view')"
+                            class="view" (click)="onEvent.emit({type: 'view', origin: 'table', data: row})">
+                            <i class="fa-solid fa-eye"></i>
+                        </button>
+
+                        <button [disabled]="currectAction != 'editar'" *ngIf="table.actions?.includes('edit')"
+                            class="edit" (click)="onEvent.emit({type: 'edit', origin: 'table', data: row})">
+                            <i class="fa-solid fa-pencil"></i>
+                        </button>
+
+                        <button [disabled]="currectAction != 'editar'" *ngIf="table.actions?.includes('delete')"
+                            class="delete" (click)="onEvent.emit({type: 'delete', origin: 'table', data: row})">
+                            <i class="fa-solid fa-trash-can"></i>
+                        </button>
+                    </aside>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <section
+        *ngIf="table.pagination?.type != 'none' && table.paginationInfo && (table.paginationInfo(store) | async) as paginationInfo"
+        class="controllers">
+
+        <span>{{ paginationInfo.numberOfElements }} de {{ paginationInfo?.totalElements ||
+            table.rows?.length ||
+            filteredRows?.length }}</span>
+
+        <aside>
+            <span>Conteúdo por página
+                <select (change)="changeNumberPerPage($event)">
+                    <option *ngFor="let value of [10, 20, 30, 40, 50]" [value]="value"
+                        [selected]="value == paginationInfo.size">{{ value}}</option>
+                </select>
+            </span>
+
+            <button (click)="previous()" [disabled]="paginationInfo.number + 1 == 1">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+
+            <span>{{ paginationInfo.number + 1 }} / {{ paginationInfo.totalPages || pageLength }}</span>
+
+            <button (click)="next()" [disabled]="paginationInfo.number + 1 >= paginationInfo.totalPages">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+        </aside>
+
+    </section>
+</ge-card>
+
+<ng-template #loader>
+    <div class="la-line-scale la-2x">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+    </div>
+</ng-template>

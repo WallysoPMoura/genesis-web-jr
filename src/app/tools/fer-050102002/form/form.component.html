@@ -1,0 +1,141 @@
+<form [formGroup]="formContas">
+  <ge-actions050102002 (salvar)="handleSave()" (incluir)="handleInclude()" (editar)="handleEdit()"
+    (cancelar)="handleCancel()">
+  </ge-actions050102002>
+  <ge-card>
+    <div class="grid-header">
+      <div>
+        <ge-select
+          label="Tipo de Conta"
+          formControlName="ctaTipoConta"
+          [options]="tpConta"
+        >
+        </ge-select>
+      </div>
+      <div formGroupName="ctaIdTipoDocCadtipodocResumido">
+        <label for="">Tipo de Docto.</label>
+        <input type="text" formControlName="tpdNome">
+      </div>
+      <div>
+        <label for="">Núm. Docto</label>
+        <input type="text" formControlName="ctaNumdoc">
+      </div>
+      <div>
+        <label for="">Dt. Docto</label>
+        <input type="text" formControlName="ctaDtConc">
+      </div>
+      <div>
+        <label for="">Vlr. Docto</label>
+        <input type="text" formControlName="ctaValor">
+      </div>
+      <div>
+        <label for="">Parc. In.</label>
+        <input type="text" formControlName="ctaNumParc">
+      </div>
+      <div>
+        <label for="">Parc. Fi.</label>
+        <input type="text" formControlName="ctaQtdParc">
+      </div>
+    </div>
+  </ge-card>
+  </form>
+  <form [formGroup]="formCob">
+  <ge-card title="DADOS GERAIS - CONTAS A PAGAR / RECEBER">
+    <div class="grid-1" >
+      <ng-container formGroupName="ctaIdBcoCobCadcaixaContasResumido">
+      <ng-container formGroupName="ccIdBancoCadbcoResumido">
+      <ge-modal label="Banco" placeholder="Banco" formControlName="bNome" (onSearch)="openModal('cadcaixaContasGetList','Banco')">
+      </ge-modal>
+      <div>
+        <label for="">Cód. Banco</label>
+        <input type="text" placeholder="Cód. Banco" formControlName="bId">
+      </div>
+      </ng-container>
+      <div>
+        <label for="">Agência</label>
+        <input type="text" placeholder="Agência" formControlName="ccAgencia">
+      </div>
+      <div>
+        <label for="">Carteira</label>
+        <input type="text" placeholder="Carteira" formControlName="ccNome">
+      </div>
+      </ng-container>
+      <div>
+        <ge-select label="Desconto" placeholder="Desconto" formControlName="ctaDesconto">
+        </ge-select>
+      </div>
+    </div>
+    <div class="grid-2">
+      <div>
+        <label for="">Nosso Número</label>
+        <input type="text" placeholder="Nosso Número" formControlName="ctaNosnum">
+      </div>
+      <div>
+        <label for="">Dig.</label>
+        <input type="text" placeholder="Dig." formControlName="ctaNosnumDig">
+      </div>
+    </div>
+    <div class="grid-3">
+      <div>
+        <label for="">Linha Digitável</label>
+        <input type="text" placeholder="Linha Digitável" formControlName="ctaLinhaDig">
+      </div>
+      <div>
+        <label for="">Código de Barras</label>
+        <input type="text" placeholder="Código de Barras" formControlName="ctaCodbar">
+      </div>
+      <div class="qr">
+        <label for="">QrCode</label>
+        <img>
+      </div>
+    </div>
+  </ge-card>
+  <ge-card title="INSTRUÇÕES - BOLETO BANCÁRIO">
+    <div class="grid-4">
+      <div>
+        <label for="">Local de Pagamento</label>
+        <input type="text" placeholder="Qualquer Agência Bancaria" formControlName="ctaLocalPagamento">
+      </div>
+    </div>
+    <div class="grid-5">
+      <div>
+        <label for="">Vencimento</label>
+        <input type="text" placeholder="Qualquer Agência Bancaria">
+      </div>
+      <div>
+        <label for="">% Juros</label>
+        <input type="text" placeholder="% Juros" formControlName="ctaJurosPorDia">
+      </div>
+      <div>
+        <label for="">% Multa</label>
+        <input type="text" placeholder="% Multa" formControlName="ctaMulta">
+      </div>
+    </div>
+    <div class="grid-5">
+      <div>
+        <label for="">Protesto</label>
+        <input type="text" placeholder="Sujeito a Protesto após" >
+      </div>
+      <div>
+        <label for="">Dias</label>
+        <input type="text" placeholder="Dias" formControlName="ctaQtdDiasProt">
+      </div>
+    </div>
+    <div class="grid-5">
+      <div>
+        <label for="">Jurídico</label>
+        <input type="text" placeholder="Encaminhar para Jurídico após">
+      </div>
+      <div>
+        <label for="">Dias</label>
+        <input type="text" placeholder="Dias" formControlName="ctaQtdDiasJuridico">
+      </div>
+    </div>
+  </ge-card>
+  <ge-tableRm050102002 [item]="formCob.get('cadcontasRemDetEntitiesList')?.value"></ge-tableRm050102002>
+  <ge-tableRe050102002 [item]="formCob.get('cadcontasRetDetEntitiesList')?.value"></ge-tableRe050102002>
+  <ge-card title="Observações">
+    <textarea rows="10" formControlName="ctaObs"></textarea>
+  </ge-card>
+
+</form>

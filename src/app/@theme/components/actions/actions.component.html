@@ -1,0 +1,5 @@
+<section [@fade]="fixed" [class.fixed]="fixed">
+    <aside>
+        <button *ngFor="let action of actions" (click)="changeAction(action)" [class.active]="currentAction == action" [disabled]="isDisabled(action)">{{ action.toUpperCase() }}</button>
+    </aside>
+</section>

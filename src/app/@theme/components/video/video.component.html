@@ -1,0 +1,19 @@
+<section>
+
+    <aside>
+        <span>{{ title }}</span>
+        <button (click)="close()"><i class="fa-solid fa-xmark"></i></button>
+    </aside>
+
+    <aside>
+        <iframe [src]="url" *ngIf="video; else nodata">
+        </iframe>
+
+        <ng-template #nodata>
+            <img src="../../../../assets/undraw_no_data_re_kwbl.svg">
+            <h3>Video não encontrado :(</h3>
+        </ng-template>
+
+    </aside>
+
+</section>

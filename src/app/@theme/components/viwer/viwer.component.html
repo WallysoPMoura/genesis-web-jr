@@ -1,0 +1,18 @@
+<div>
+  <label>
+  </label>
+  <div class="search-input-container">
+    <input
+      type="text"
+      [disabled]="disabled"
+      [readOnly]="true"
+      (focus)="onTouched()"
+      (input)="onChange(value)"
+    />
+    <i
+      class="fa-solid fa-eye"
+      (click)="onSearchClick()"
+      [class.disabled]="disabled">
+    </i>
+  </div>
+</div>

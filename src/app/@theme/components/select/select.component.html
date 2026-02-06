@@ -1,0 +1,21 @@
+<span *ngIf="required" class="required-asterisk"> *</span>
+<label>{{ label }}</label>
+<section
+[class.active]="active && !disabled"
+[class.disabled]="disabled"
+(click)="!disabled && (active = !active)"
+(clickOutside)="!disabled && (active = false)">
+<aside>
+  <span [class.selected]="selected">{{ displayInfo }}</span>
+</aside>
+
+<aside>
+  <i class="fa-solid fa-chevron-down" [class.expanded]="expanded"></i>
+</aside>
+
+<ol *ngIf="!disabled">
+  <li *ngFor="let option of options" (click)="select(option)">
+    {{ option[labelField] }} <!-- Usando o campo dinâmico para o label -->
+    </li>
+  </ol>
+</section>

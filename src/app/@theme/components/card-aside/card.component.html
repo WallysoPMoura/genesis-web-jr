@@ -1,0 +1,13 @@
+<section>
+  <div class="box-header">
+    <aside class="card-header" *ngIf="title">{{ title }}</aside>
+  </div>
+    <aside class="route-list" *ngIf="route">
+        <span *ngFor="let path of route; let index = index" [class.current]="index == route.length - 1" [routerLink]="path.route ? [path.route] : []">{{path.title}} <span *ngIf="index < route.length - 1">></span>
+        </span>
+      </aside>
+
+    <aside class="card-body row" *ngIf="!route" [ngStyle]="{'justify-content': justify}">
+        <ng-content></ng-content>
+    </aside>
+</section>

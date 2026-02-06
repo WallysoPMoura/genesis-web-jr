@@ -1,0 +1,59 @@
+<form [formGroup]="formContas">
+  <ge-actions050102006 (salvar)="handleSave()" (incluir)="handleInclude()" (editar)="handleEdit()"
+    (cancelar)="handleCancel()">
+  </ge-actions050102006>
+  <ge-card>
+    <div class="grid-header">
+      <div>
+        <ge-select
+          label="Tipo de Conta"
+          formControlName="ctaTipoConta"
+          [options]="tpConta"
+        >
+        </ge-select>
+      </div>
+      <div formGroupName="ctaIdTipoDocCadtipodocResumido">
+        <label for="">Tipo de Docto.</label>
+        <input type="text" formControlName="tpdNome">
+      </div>
+      <div>
+        <label for="">Núm. Docto</label>
+        <input type="text" formControlName="ctaNumdoc">
+      </div>
+      <div>
+        <label for="">Dt. Docto</label>
+        <input type="text" formControlName="ctaDtConc">
+      </div>
+      <div>
+        <label for="">Vlr. Docto</label>
+        <input type="text" formControlName="ctaValor">
+      </div>
+      <div>
+        <label for="">Parc. In.</label>
+        <input type="text" formControlName="ctaNumParc">
+      </div>
+      <div>
+        <label for="">Parc. Fi.</label>
+        <input type="text" formControlName="ctaQtdParc">
+      </div>
+    </div>
+  </ge-card>
+  </form>
+  <form [formGroup]="formHistoricoForTable">
+  <ge-card title="HISTÓRICO - CONTAS A PAGAR / RECEBER">
+    <div class="grid-1">
+      <div>
+        <label for="">Dt. Assunto</label>
+        <input type="datetime-local" formControlName="cchData">
+      </div>
+      <div>
+        <label for="">Resumo</label>
+        <input type="text" placeholder="Resumo" formControlName="cchHistorico">
+      </div>
+      <div>
+        <button ge-button type="button" [disabled]="formHistoricoForTable.disabled" (click)="addData()">+</button>
+      </div>
+    </div>
+  </ge-card>
+</form>
+<ge-table050102006 [item]="formHistorico.get('cadcontasHistorico')?.value" [icon]="formHistoricoForTable.disabled"></ge-table050102006>

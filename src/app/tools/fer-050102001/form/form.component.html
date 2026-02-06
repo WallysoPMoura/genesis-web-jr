@@ -1,0 +1,207 @@
+<form [formGroup]="formContasDadosGerais">
+  <ge-actions050102001 (salvar)="handleSave()" (incluir)="handleInclude()" (excluir)="handleExclude()" (editar)="handleEdit()"
+    (cancelar)="handleCancel()">
+  </ge-actions050102001>
+  <ge-card title="DADOS GERAIS - CONTAS A PAGAR / RECEBER">
+    <div class="grid-1">
+      <div>
+        <ge-select label="Tipo Conta" placeholder="Tipo Conta" formControlName="ctaTipoConta" [options]="tpConta">
+        </ge-select>
+      </div>
+      <div formGroupName="ctaIdTipoDocCadtipodocResumido">
+        <ge-select
+          label="Tipo Docto."
+          placeholder="Tipo Docto."
+          formControlName="tpdId"
+          [options]="tpDoc"
+        ></ge-select>
+      </div>
+      <div>
+        <label for="">Núm Docto.</label>
+        <input type="text" placeholder="Núm Docto." formControlName="ctaNumdoc">
+      </div>
+      <div>
+        <label for="">Vl. Docto</label>
+        <input type="text" placeholder="Vl. Docto" formControlName="ctaValor">
+      </div>
+      <div>
+        <label for="">Parc. Ini.</label>
+        <input type="text" placeholder="Parcela Ini." formControlName="ctaNumParc">
+      </div>
+      <div>
+        <label for="">Parc. Fin.</label>
+        <input type="text" placeholder="Parcela Fin." formControlName="ctaQtdParc">
+      </div>
+      <div>
+        <ge-select label="Situação" placeholder="Situação" formControlName="ctaSituacao" [options]="status"></ge-select>
+      </div>
+    </div>
+    <div class="grid-2" formGroupName="ctaIdPessoaCadpessoasResumido">
+      <ge-modal
+      label="Cód. Pessoa"
+      placeholder="Cód. Pessoa"
+      formControlName="cpId"
+      (onSearch)="openModal('cadpessoasGetList','Pessoa')"
+      ></ge-modal>
+      <div>
+        <label for="">Pessoa</label>
+        <input type="text" placeholder="Pessoa" formControlName="cpRazaoSoc">
+      </div>
+      <ge-viwer>
+      </ge-viwer>
+    </div>
+    <div class="grid-2" formGroupName="ctaIdVendCadpessoasResumido">
+      <ge-modal (onSearch)="openModal('cadpessoasGetList','Vendedor')" label="Cód. Vendedor" placeholder="Cód. Vendedor" formControlName="cpId">
+      </ge-modal>
+      <div>
+        <label for="">Vendedor</label>
+        <input type="text" placeholder="Vendedor" formControlName="cpRazaoSoc">
+      </div>
+    </div>
+    <div class="grid-4">
+      <div>
+        <label for="">Dt. Emissão</label>
+        <input type="date" formControlName="ctaDtEmissao">
+      </div>
+      <div>
+        <label for="">Dt. Vencimento</label>
+        <input type="date" formControlName="ctaDtVcto">
+      </div>
+    </div>
+    <div class="grid-3">
+      <div>
+        <label for="">Núm. Pedido</label>
+        <input type="text" placeholder="Núm. Pedido" formControlName="ctaIdPed" readonly>
+      </div>
+      <div>
+        <label for="">Núm. N. Fiscal</label>
+        <input type="text" placeholder="Núm. N. Fiscal" formControlName="ctaNumDoc">
+      </div>
+      <div>
+        <label for="">Valor. NF</label>
+        <input type="text" placeholder="Valor. NF" formControlName="ctaValor">
+      </div>
+    </div>
+    <div class="grid-4">
+      <ng-container formGroupName="ctaIdFpgtoCadfpgtoResumido">
+        <ge-modal
+        label="Forma de Pagto."
+         placeholder="Forma de Pagto."
+         formControlName="fpgtNome"
+          (onSearch)="openModal('cadfpgtoGetList','Forma de Pagamento')">
+        </ge-modal>
+      </ng-container>
+      <div>
+        <ge-select label="Competência" placeholder="Competência" formControlName="ctaCompetenciaTipo"
+          [options]="competencia">
+        </ge-select>
+      </div>
+      <ng-container [formGroup]="formMesAno">
+        <div>
+          <label>Mês</label>
+          <input type="text" placeholder="Mês" formControlName="mes" (change)="atualizarCompetencia()">
+        </div>
+        <div>
+          <label>Ano</label>
+          <input type="text" placeholder="Ano" formControlName="ano" (change)="atualizarCompetencia()">
+        </div>
+      </ng-container>
+    </div>
+
+  </ge-card>
+  <ge-card title="DADOS PARA O CAIXA">
+    <div class="grid-5" formGroupName="ctaIdBcoCaixaCadcaixaContasResumido">
+      <ng-container formGroupName="ccIdBancoCadbcoResumido">
+        <ge-modal label="Cód. Banco" placeholder="Cód. Banco" formControlName="bId" (onSearch)="openModal('cadcaixaContasGetList','Bancos')">
+        </ge-modal>
+        <div>
+          <label for="">Nome Banco</label>
+          <input type="text" placeholder="Nome Banco" formControlName="bNome">
+        </div>
+      </ng-container>
+    </div>
+  </ge-card>
+  <ge-card title="DADOS PARA O FISCAL">
+    <div class="grid-5" formGroupName="ctaIdDptoCaddptoContasResumido">
+      <ge-modal label="Cód. Depto" placeholder="Cód. Depto" formControlName="dcId" (onSearch)="openModal('caddptoContasGetList', 'Departamentos')">
+      </ge-modal>
+      <div>
+        <label for="">Departamento</label>
+        <input type="text" placeholder="Departamento" formControlName="dcNome">
+      </div>
+    </div>
+    <div class="grid-5" formGroupName="ctaIdCcuCadccuContasResumido">
+      <ge-modal label="Cód. C. Custo" placeholder="Cód. C. Custo" formControlName="ccCodigo" (onSearch)="openModal('cadccuContasGetList', 'Centro de Custos')">
+      </ge-modal>
+      <div>
+        <label for="">Centro de Custo</label>
+        <input type="text" placeholder="Centro de Custo" formControlName="ccNome">
+      </div>
+      <div>
+        <label for="">Nat</label>
+        <input type="text" placeholder="Nat" formControlName="ccNatdc">
+      </div>
+    </div>
+    <div class="grid-5" formGroupName="ctaIdPlanoCtaResCadplanoCtaResResumido">
+      <ge-modal label="Cód. Pl. Contas. Res." placeholder="Cód. Pl. Contas. Res." formControlName="cprId" (onSearch)="openModal('cadplanoCtaResGetList', 'Plano de Contas Res')">
+      </ge-modal>
+      <div>
+        <label for="">Plano de Contas Resumido</label>
+        <input type="text" placeholder="Plano de Contas Resumido" formControlName="cprNome">
+      </div>
+    </div>
+    <div class="grid-5" formGroupName="ctaIdPlanoCtaCadplanoContasResumido">
+      <div>
+        <label for="">Rec./Desp.</label>
+        <input type="text" placeholder="Rec./Desp." formControlName="cpcId">
+      </div>
+      <div>
+        <ge-modal
+          label="Cód. Plano de Contas - Fiscal"
+          placeholder="Cód. Plano de Contas - Fiscal"
+          formControlName="cpcNome"
+          (onSearch)="openModal('cadplanoContasGetList', 'Plano de Contas')"
+        >
+        </ge-modal>
+      </div>
+    </div>
+    <div>
+      <label for="">Descrição do Movimento</label>
+      <textarea rows="10" formControlName="ctaDescMov"></textarea>
+    </div>
+  </ge-card>
+</form>
+<ge-card title="AÇÕES RELACIONADAS AO TÍTULO">
+  <div class="grid-6">
+    <button ge-button type="button">BAIXAR TÍTULO</button>
+    <button ge-button type="button">DIVIDIR TÍTULO</button>
+    <button ge-button type="button">AGRUPAR TÍTULO</button>
+  </div>
+  <div class="grid-6">
+    <button ge-button type="button">EMITIR RECIBO</button>
+    <button ge-button type="button">EMITIR BOLETO</button>
+    <button ge-button type="button">EMITIR DUPLICATA</button>
+  </div>
+</ge-card>
+
+
+
+
+
+
+
+<!--
+<ng-template #loader>
+  <div class="la-line-scale la-2x">
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+  </div>
+</ng-template>
+
+<div *ngIf="isLoading">
+  <ng-container *ngTemplateOutlet="loader"></ng-container>
+</div>
+-->

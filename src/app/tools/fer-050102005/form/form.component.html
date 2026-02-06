@@ -1,0 +1,78 @@
+<form [formGroup]="formContas">
+  <ge-actions050102005 (salvar)="handleSave()" (incluir)="handleInclude()" (editar)="handleEdit()"
+    (cancelar)="handleCancel()">
+  </ge-actions050102005>
+  <ge-card>
+    <div class="grid-header">
+      <div>
+        <ge-select
+          label="Tipo de Conta"
+          formControlName="ctaTipoConta"
+          [options]="tpConta"
+        >
+        </ge-select>
+      </div>
+      <div formGroupName="ctaIdTipoDocCadtipodocResumido">
+        <label for="">Tipo de Docto.</label>
+        <input type="text" formControlName="tpdNome">
+      </div>
+      <div>
+        <label for="">Núm. Docto</label>
+        <input type="text" formControlName="ctaNumdoc">
+      </div>
+      <div>
+        <label for="">Dt. Docto</label>
+        <input type="text" formControlName="ctaDtConc">
+      </div>
+      <div>
+        <label for="">Vlr. Docto</label>
+        <input type="text" formControlName="ctaValor">
+      </div>
+      <div>
+        <label for="">Parc. In.</label>
+        <input type="text" formControlName="ctaNumParc">
+      </div>
+      <div>
+        <label for="">Parc. Fi.</label>
+        <input type="text" formControlName="ctaQtdParc">
+      </div>
+    </div>
+  </ge-card>
+  </form>
+<form>
+  <ge-card title="DOCUMENTOS / IMAGENS DE PRODUTOS E SERVIÇOS">
+    <div class="grid-1">
+      <div>
+        <label>Nome do Documento / Imagem</label>
+        <input type="text" #nomeObs [disabled]="disabled" placeholder="Nome do Documento / Imagem">
+      </div>
+      <div>
+        <label>Arquivo</label>
+        <input style="padding: 0.73rem;" type="file" #fileInput [disabled]="disabled" required>
+      </div>
+      <div>
+        <button ge-button type="button" (click)="addDocumento()" [disabled]="disabled">Adicionar</button>
+      </div>
+    </div>
+  </ge-card>
+</form>
+<ge-table050102005 [data]="formDoc.get('cadcontasDoc')?.value" (onEvent)="handleTableEvent($event);" (delEvent)="tbChange();" [icon]="disabled"></ge-table050102005>
+
+
+
+
+<!--
+<ng-template #loader>
+  <div class="la-line-scale la-2x">
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+  </div>
+</ng-template>
+
+<div *ngIf="isLoading">
+  <ng-container *ngTemplateOutlet="loader"></ng-container>
+</div>
+-->

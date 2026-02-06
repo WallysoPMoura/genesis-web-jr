@@ -1,0 +1,85 @@
+:host {
+    
+    padding-bottom: 2.6rem;
+
+    position: relative;
+
+    $input-padding: .8rem 1.6rem;
+
+    button {
+        position: absolute;
+        top: 3.2rem;
+        right: 1rem;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        font-size: 2.5rem;
+
+        color: #BDBDBD;
+
+        background-color: transparent;
+        border: none;
+        outline: none;
+    }
+
+
+    input,
+    select {
+        font-family: 'Montserrat', sans-serif;
+
+        padding: $input-padding;
+
+        border: .1rem solid #BDBDBD;
+        border-radius: .8rem;
+
+        background-color: #fff;
+
+        outline: none;
+
+        width: 100%;
+    }
+
+    aside {
+
+        position: relative;
+
+        i {
+            z-index: -1;
+
+            position: absolute;
+            right: 1rem;
+            top: 0.75rem;
+            font-size: 2.5rem;
+
+            transition: 0.3s;
+
+            color: #8A8A8A;
+
+            &.focus {
+                transform: rotate(180deg);
+            }
+
+        }
+
+        select {
+            padding: .8rem 1.6rem;
+            appearance: none;
+        }
+
+    }
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+    appearance: none;
+    margin: 0;
+}
+
+input[type="number"] {
+    appearance: textfield;
+}
+.text-danger {
+    color: red !important; // Ou a cor desejada para o texto da label
+}

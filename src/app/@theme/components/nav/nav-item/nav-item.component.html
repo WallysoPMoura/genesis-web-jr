@@ -1,0 +1,24 @@
+<li [class.selected]="selected && !item.options" [class.has-selected-child]="hasSelectedChild()">
+  <a (click)="select(item)">
+    <span><i [class]="item.icon"></i> {{ item.title }}</span>
+    <i class="fa-solid fa-caret-down"
+       *ngIf="item.options"
+       [class.expanded]="shouldBeExpanded"></i>
+  </a>
+
+  <ul *ngIf="item.options && shouldBeExpanded" @slide>
+    <ng-container *ngFor="let option of item.options">
+      <ge-navItem *ngIf="option.options"
+                  [item]="option"
+                  (onSelect)="onSelect.emit($event)"></ge-navItem>
+
+      <li *ngIf="!option.options"
+          [class.selected]="option.link == tool"
+          (click)="select(option)">
+        <a>
+          <span><i [class]="option.icon"></i> {{ option.title }}</span>
+        </a>
+      </li>
+    </ng-container>
+  </ul>
+</li>

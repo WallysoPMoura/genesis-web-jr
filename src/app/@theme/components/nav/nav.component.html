@@ -1,0 +1,5 @@
+<nav [class.expanded]="expanded">
+    <ol>
+        <ge-navItem *ngFor="let item of items" [item]="item" (onSelect)="onSelect.emit($event)" #navItems></ge-navItem>
+    </ol>
+</nav>

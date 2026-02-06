@@ -1,0 +1,3 @@
+<ng-container *ngIf="label">
+    <label [ngClass]="{'text-danger': invalidoCpfCnpj && field.control == 'cpCnpjOuCpf'}">{{ label }}</label> <span class="text-danger" *ngIf="isRequired"> * </span>
+</ng-container>
